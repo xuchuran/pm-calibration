@@ -20,6 +20,7 @@ const usd = (v) => {
   return `$${(v / 1e3).toFixed(0)}K`;
 };
 const zhOf = (p) => p.zh || p.question;
+const fmtDate = (iso) => (iso ? String(iso).slice(0, 10) : '—');
 
 const BASE = `
   *{box-sizing:border-box;margin:0;padding:0}
@@ -52,43 +53,60 @@ function cover({ day, penny, lead, stamp }) {
   const inner = `
   <div class="bar"></div>
   <div class="pad top">
-    <div class="kicker">PREDICTION MARKETS · DAY ${String(day).padStart(2, '0')}</div>
-    <div class="label">今天最离谱的一个</div>
-    <h1>${esc(zh)}</h1>
-    ${showEn ? `<div class="en">${esc(lead.question)}</div>` : ''}
-    <div class="lede">今天入库的 ${penny} 个合约里，它成交最大、价格最低</div>
-    <div class="price"><div class="pline">
-      <span class="num">${cents(lead.underdogPrice)}</span><span class="unit">美分</span></div>
-      <div class="cap">押「${lead.underdogSide === 'Yes' ? '会' : '不会'}」的价格 —— 市场认为它几乎不会发生</div>
-      <div class="mult">猜中赔 ${Math.round(100 / (lead.underdogPrice * 100))} 倍：花 1 块钱买，真发生就变 ${Math.round(1 / lead.underdogPrice)} 块</div>
+    <div class="head">
+      <div class="kicker">PREDICTION MARKETS · DAY ${String(day).padStart(2, '0')}</div>
+      <div class="label">市场名</div>
+      <h1>${esc(zh)}</h1>
+      ${showEn ? `<div class="en">${esc(lead.question)}</div>` : ''}
+      <div class="lede">今天入库的 ${penny} 个合约里，它最离谱：成交最大、价格最低</div>
     </div>
-    <div class="stats">
-      <div class="st"><div class="k">成交额</div><div class="v">${usd(lead.volumeUsd)}</div></div>
-      <div class="st"><div class="k">到期</div><div class="v">${lead.days} 天</div></div>
-      <div class="st"><div class="k">今日同类</div><div class="v">${penny - 1} 个</div></div>
+    <div class="pm">
+      <div class="price"><div class="pline">
+        <span class="num">${cents(lead.underdogPrice)}</span><span class="unit">美分</span></div>
+      </div>
+      <div class="cap">押「${lead.underdogSide === 'Yes' ? '会' : '不会'}」的价钱<br>市场认为它几乎不会发生</div>
+    </div>
+    <div class="gauge">
+      <div class="gt">市场给它 ${(lead.underdogPrice * 100).toFixed(1)}% 的概率，整条尺子只有这么一小段</div>
+      <div class="gtrack"><div class="gmark" style="left:${(lead.underdogPrice * 100).toFixed(2)}%"></div></div>
+      <div class="gscale"><span>0</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+    </div>
+    <div class="bottom">
+      <div class="timeband">
+        <div class="cell"><div class="tk">到期日期</div><div class="tv">${fmtDate(lead.endDateIso)}</div></div>
+        <div class="cell"><div class="tk">剩余时间</div><div class="tv">${lead.days} 天</div></div>
+        <div class="cell"><div class="tk">成交额</div><div class="tv">${usd(lead.volumeUsd)}</div></div>
+      </div>
+      <div class="mult">猜中赔 ${Math.round(100 / (lead.underdogPrice * 100))} 倍：花 1 块钱买，真发生就变 ${Math.round(1 / lead.underdogPrice)} 块 · 合约 #${lead.marketId ?? '—'}</div>
     </div>
   </div>
-  <div class="pad foot"><div>2 美分以下的合约，全部入库</div><div>01 / 03</div></div>`;
+  <div class="pad foot"><div>2 美分以下的合约，全部入库 · 今日同类 ${penny - 1} 个</div><div>01 / 03</div></div>`;
 
   const extra = `
-  .top{display:flex;flex-direction:column}
-  .label{font-size:31px;color:#2563eb;font-weight:700;margin-top:54px;letter-spacing:1px}
-  h1{font-size:64px;line-height:1.34;font-weight:800;letter-spacing:-1px;margin-top:24px;color:#0f172a;max-width:920px}
-  .en{font-size:23px;color:#98a2b3;line-height:1.5;margin-top:18px;max-width:880px;
-      max-height:70px;overflow:hidden}
-  .lede{font-size:29px;color:#667085;margin-top:26px;line-height:1.6}
-  .price{flex:1;display:flex;flex-direction:column;justify-content:center}
+  .top{display:flex;flex-direction:column;justify-content:space-between}
+  .label{font-size:30px;color:#2563eb;font-weight:700;margin-top:52px;letter-spacing:1px}
+  h1{font-size:78px;line-height:1.3;font-weight:800;letter-spacing:-1.8px;margin-top:20px;color:#0f172a;max-width:960px}
+  .en{font-size:24px;color:#98a2b3;line-height:1.5;margin-top:16px;max-width:900px;
+      max-height:72px;overflow:hidden}
+  .lede{font-size:28px;color:#667085;margin-top:24px;line-height:1.6}
+  .pm{display:flex;justify-content:space-between;align-items:center;gap:28px}
   .pline{white-space:nowrap}
-  .num{font-family:Consolas,monospace;font-size:196px;line-height:.9;font-weight:700;color:#2563eb;letter-spacing:-8px}
-  .unit{font-size:48px;color:#475467;margin-left:10px;font-weight:700}
-  .cap{font-size:32px;color:#344054;margin-top:26px;line-height:1.5}
-  .mult{font-size:29px;color:#98a2b3;margin-top:16px;line-height:1.55}
-  .stats{display:flex;padding-top:42px;border-top:1px solid #e4e7ec}
-  .st{flex:1;border-right:1px solid #e4e7ec;padding-left:0}
-  .st:last-child{border-right:0;padding-left:36px}
-  .st:nth-child(2){padding-left:36px}
-  .k{font-size:24px;color:#98a2b3;letter-spacing:1px}
-  .v{font-family:Consolas,monospace;font-size:44px;color:#0f172a;font-weight:700;margin-top:10px}`;
+  .num{font-family:Consolas,monospace;font-size:184px;line-height:.9;font-weight:700;color:#2563eb;letter-spacing:-8px}
+  .unit{font-size:46px;color:#475467;margin-left:8px;font-weight:700}
+  .cap{font-size:30px;color:#344054;line-height:1.55;text-align:right;flex:none}
+  .gauge{margin-top:8px}
+  .gt{font-size:25px;color:#98a2b3;line-height:1.5}
+  .gtrack{position:relative;height:16px;background:#eef2f8;border-radius:8px;margin-top:16px}
+  .gmark{position:absolute;top:-8px;width:8px;height:32px;background:#2563eb;border-radius:4px;margin-left:-4px}
+  .gscale{display:flex;justify-content:space-between;font-size:22px;color:#c3cad6;
+          font-family:Consolas,monospace;margin-top:10px}
+  .timeband{display:flex;border-top:2px solid #0f172a;border-bottom:1px solid #e4e7ec;padding:30px 0}
+  .cell{flex:1;border-right:1px solid #e4e7ec;padding-left:0}
+  .cell:nth-child(2){padding-left:30px}
+  .cell:nth-child(3){padding-left:30px;border-right:0}
+  .tk{font-size:23px;color:#98a2b3;letter-spacing:2px}
+  .tv{font-family:Consolas,monospace;font-size:50px;color:#0f172a;font-weight:700;margin-top:10px;letter-spacing:-1px}
+  .mult{font-size:26px;color:#98a2b3;line-height:1.55;padding:26px 0 30px}`;
 
   return shell(inner, extra);
 }
@@ -121,7 +139,7 @@ function list({ day, picks, stamp, band }) {
         <div class="n">${String(i + 1).padStart(2, '0')}</div>
         <div class="body">
           <div class="q">${esc(zhOf(p))}</div>
-          <div class="meta">押「${p.underdogSide === 'Yes' ? '会' : '不会'}」· ${p.days} 天后到期</div>
+          <div class="meta">押「${p.underdogSide === 'Yes' ? '会' : '不会'}」· ${p.days} 天后到期 <b>${fmtDate(p.endDateIso)}</b></div>
         </div>
         <div class="val"><div class="p">${cents(p.underdogPrice)}<span>c</span></div><div class="v">${usd(p.volumeUsd)}</div></div>
       </div>`
@@ -154,6 +172,7 @@ function list({ day, picks, stamp, band }) {
   .body{flex:1}
   .q{font-size:35px;line-height:1.4;color:#0f172a;font-weight:600;letter-spacing:-.2px}
   .meta{font-size:24px;color:#98a2b3;margin-top:13px}
+  .meta b{color:#2563eb;font-family:Consolas,monospace;font-size:25px;margin-left:4px}
   .val{text-align:right;min-width:190px}
   .p{font-family:Consolas,monospace;font-size:58px;font-weight:700;color:#2563eb;letter-spacing:-2px}
   .p span{font-size:28px;margin-left:2px;color:#7aa2f0}
