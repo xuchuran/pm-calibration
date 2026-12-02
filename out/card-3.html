@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge"><style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden}
+  body{background:#0b0f15;color:#e9eef6;font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .s{position:relative;width:1080px;height:1920px;display:flex;flex-direction:column;overflow:hidden}
+  .bar{position:absolute;top:0;left:0;right:0;height:6px;
+       background:linear-gradient(90deg,#2f6bff,#6ea8ff 55%,rgba(110,168,255,0))}
+  .kicker{font-size:24px;letter-spacing:8px;color:#6f7f96;font-family:Consolas,monospace}
+  .pad{padding:0 84px;position:relative}
+  .pad.top{padding-top:140px;flex:1}
+  .foot{display:flex;justify-content:space-between;align-items:flex-end;
+        font-size:22px;color:#5f6e84;font-family:Consolas,monospace;letter-spacing:1px;
+        padding-bottom:78px}
+
+  .kicker{padding-bottom:30px}
+  .top{display:flex;flex-direction:column}
+  h2{font-size:82px;font-weight:800;letter-spacing:-2px;line-height:1.22}
+  .text{margin-top:76px;border-left:5px solid #2f6bff;padding-left:38px}
+  .text p{font-size:38px;line-height:1.62;color:#c9d5e6;margin-bottom:22px}
+  .text b{color:#7aa8ff;font-weight:700}
+  .q-mark{font-size:41px;color:#8b9bb3;line-height:1.55;margin-top:52px}
+  .q-hl{font-size:56px;font-weight:800;color:#ffffff;line-height:1.46;letter-spacing:-1px}
+  .q-tail{font-size:31px;color:#6f7f96;margin-top:56px;line-height:1.6}
+  .hashbox{margin-top:auto;margin-bottom:26px;background:#111823;border:1px solid #1f2a3a;border-radius:14px;padding:38px 40px}
+  .hl-label{font-family:Consolas,monospace;font-size:25px;color:#4ec98a;letter-spacing:1.5px}
+  .hl-val{font-family:Consolas,monospace;font-size:24px;color:#7c8ba1;margin-top:18px;word-break:break-all;line-height:1.5}
+  .hl-note{font-size:29px;color:#8b9bb3;margin-top:24px;line-height:1.6}</style></head>
+<body><div class="s">
+  <div class="bar"></div>
+  <div class="pad top">
+    <div class="kicker">WHY A RECORD · DAY 01</div>
+    <h2>我每天记一次价<br>等市场自己出结果</h2>
+    <div class="text">
+      <p>这些价格，是在结果出来<b>之前</b>写进哈希链的。</p>
+      <p>合约结算后逐条对账，公开误差。</p>
+      <p class="q-mark">不为预测。<br>只为一个问题：</p>
+      <p class="q-hl">市场在 2 美分以下的定价，<br>究竟准不准。</p>
+      <p class="q-tail">记满 30 天、90 天，曲线自己说话。不删、不改、不补。</p>
+    </div>
+    <div class="hashbox">
+      <div class="hl-label">CHAIN PASS · 1 RECORD</div>
+      <div class="hl-val">HEAD 5764f8ade0b34683123dff9622e6011c…</div>
+      <div class="hl-note">任何人可以克隆仓库，用一行命令复算整条链 —— 改一个数字，链就断。</div>
+    </div>
+  </div>
+  <div class="pad foot"><div>03 / 03</div><div>今日 285 个合约 · 97 个不到 2 美分</div></div></div></body></html>

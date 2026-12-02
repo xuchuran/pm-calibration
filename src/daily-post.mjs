@@ -14,6 +14,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readRecords, verifyChain } from './lib/ledger.mjs';
 import { utc8Stamp } from './lib/util.mjs';
+import { buildSeries } from './cards.mjs';
 
 const ROOT = path.resolve(process.env.PM_ROOT || path.join(path.dirname(fileURLToPath(import.meta.url)), '..'));
 const OUT = path.join(ROOT, 'out');
@@ -52,8 +53,10 @@ function main() {
   const pennyCount = snap.markets.filter((m) => m.underdogPrice <= 0.02).length;
 
   // --- caption -------------------------------------------------------------
+  const lead = picks[0];
   const lines = [];
-  lines.push(`市场给这些事定了价，价格不到 2 美分。`);
+  lines.push(`今天市场给「${lead.question}」的定价是 ${cents(lead.underdogPrice)}，也就是 ${(lead.underdogPrice * 100).toFixed(1)}% 的概率 —— 成交额 ${usd(lead.volumeUsd)}。`);
+  lines.push(`（图 1 是它，图 2 是今天最离谱的三个，图 3 是我在记什么）`);
   lines.push('');
   for (const p of picks) {
     lines.push(`· ${p.question}`);
@@ -139,8 +142,22 @@ function main() {
 </div></body></html>`;
 
   fs.writeFileSync(path.join(OUT, 'card.html'), card, 'utf8');
+
+  // Vertical three-part series for TikTok / carousels.
+  const seriesFiles = buildSeries(OUT, {
+    day,
+    total: snap.markets.length,
+    penny: pennyCount,
+    picks,
+    head: chain.head,
+    entries: chain.entries,
+    ok: chain.ok,
+    stamp: utc8Stamp(Date.now()),
+  });
+
   console.log(`[post] picks: ${picks.length} · penny band ${pennyCount}/${snap.markets.length}`);
   console.log(`[post] wrote out/post-zh.txt, out/post-en.txt, out/card.html`);
+  console.log(`[post] series: ${seriesFiles.map((f) => path.basename(f)).join(', ')}`);
   for (const p of picks) console.log(`   ${cents(p.underdogPrice).padStart(7)}  ${usd(p.volumeUsd).padStart(6)}  ${p.question.slice(0, 64)}`);
 }
 

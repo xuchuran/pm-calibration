@@ -31,6 +31,12 @@ if not exist "%CHROME%" (
 "%CHROME%" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=2 --window-size=1600,900 --screenshot="%CD%\out\card.png" "file:///%CD:\=/%/out/card.html" >nul 2>&1
 if exist "%CD%\out\card.png" echo   card.png rendered
 
+REM The vertical three-part series for TikTok / carousel posts (1080x1920 @2x).
+for %%N in (1 2 3) do (
+  "%CHROME%" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=2 --window-size=1080,1920 --screenshot="%CD%\out\card-%%N.png" "file:///%CD:\=/%/out/card-%%N.html" >nul 2>&1
+)
+if exist "%CD%\out\card-3.png" echo   card-1..3.png rendered
+
 :verify
 echo [5/6] verify
 "%NODE%" verify-ledger.mjs
