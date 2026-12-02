@@ -4,6 +4,8 @@
 
 预测市场极限价格（长尾 ≤10 美分）的校准记录：结果出来**之前**把价格快照写进哈希链，事后对账，公开误差。
 
+Live record: **https://xuchuran.github.io/pm-calibration/**
+
 ---
 
 ## What this repo actually is
