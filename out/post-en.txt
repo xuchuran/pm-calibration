@@ -1,0 +1,8 @@
+Prices on the impossible.
+
+· Will the US confirm that aliens exist before 2027? — 1.4c, $48M traded, resolves in 30d
+· Will the Iranian regime fall before 2027? — 1.4c, $31M traded, resolves in 30d
+· Will there be no change in Fed interest rates after the December 2026 meeting? — 1.8c, $22M traded, resolves in 8d
+
+285 Polymarket contracts sit between 1 and 10 cents on the underdog side today, 97 of them under 2 cents.
+Every price is hashed into a chain before the result exists, then reconciled. Day 1. Head 5764f8ade0b3...

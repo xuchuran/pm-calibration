@@ -1,0 +1,12 @@
+市场给这些事定了价，价格不到 2 美分。
+
+· Will the US confirm that aliens exist before 2027?
+　押「会」1.4c · 成交 $48M · 30 天后到期
+· Will the Iranian regime fall before 2027?
+　押「会」1.4c · 成交 $31M · 30 天后到期
+· Will there be no change in Fed interest rates after the December 2026 meeting?
+　押「会」1.8c · 成交 $22M · 8 天后到期
+
+今天 Polymarket 上有 285 个合约的弱侧报价在 1–10 美分之间，其中 97 个不到 2 美分。
+我每天在这些结果出来之前把价格记进哈希链，等结算后对账：市场在 2 美分以下的定价，究竟准不准。
+第 1 天。链头 5764f8ade0b3…

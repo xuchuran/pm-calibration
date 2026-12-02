@@ -1,5 +1,5 @@
 @echo off
-REM pm-calibration daily run: snapshot -> settle -> report -> verify -> publish
+REM pm-calibration daily run: snapshot -> settle -> report -> post -> verify -> publish
 REM Safe to run more than once a day; the snapshot step is idempotent and the
 REM ledger refuses to overwrite an existing record.
 setlocal
@@ -7,27 +7,39 @@ cd /d "%~dp0"
 
 set "NODE=C:\Program Files\nodejs\node.exe"
 if not exist "%NODE%" set "NODE=node"
+set "CHROME=C:\Program Files\Google\Chrome\Application\chrome.exe"
 
-echo [1/5] snapshot
+echo [1/6] snapshot
 "%NODE%" src\snapshot.mjs
 if errorlevel 1 goto :fail
 
-echo [2/5] settle
+echo [2/6] settle
 "%NODE%" src\settle.mjs
 if errorlevel 1 goto :fail
 
-echo [3/5] report
+echo [3/6] report
 "%NODE%" src\report.mjs
 if errorlevel 1 goto :fail
 
-echo [4/5] verify
+echo [4/6] daily post
+"%NODE%" src\daily-post.mjs
+if errorlevel 1 goto :fail
+if not exist "%CHROME%" (
+  echo   Chrome not found - card.png skipped, card.html is still fresh
+  goto :verify
+)
+"%CHROME%" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=2 --window-size=1600,900 --screenshot="%CD%\out\card.png" "file:///%CD:\=/%/out/card.html" >nul 2>&1
+if exist "%CD%\out\card.png" echo   card.png rendered
+
+:verify
+echo [5/6] verify
 "%NODE%" verify-ledger.mjs
 if errorlevel 1 goto :fail
 
 REM Publishing is the point of the record: a chain that only exists on one disk
 REM proves nothing. A push failure does not fail the run - the local ledger is
 REM already written and will be published on the next successful run.
-echo [5/5] publish
+echo [6/6] publish
 git add -A >nul 2>&1
 git diff --cached --quiet
 if not errorlevel 1 (
