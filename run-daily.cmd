@@ -37,6 +37,11 @@ for %%N in (1 2 3) do (
 )
 if exist "%CD%\out\card-3.png" echo   card-1..3.png rendered
 
+REM One tall image for X: the three cards stitched, so the post reads top to
+REM bottom instead of being cropped into a grid of tiles.
+powershell -NoProfile -ExecutionPolicy Bypass -File "src\stack.ps1" "%CD%" >nul 2>&1
+if exist "%CD%\out\card-stack.png" echo   card-stack.png stitched
+
 :verify
 echo [5/6] verify
 "%NODE%" verify-ledger.mjs
