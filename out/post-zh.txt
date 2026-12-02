@@ -1,11 +1,11 @@
-今天市场给「Will the US confirm that aliens exist before 2027?」的定价是 1.4c，也就是 1.4% 的概率 —— 成交额 $48M。
+今天市场给「美国会在2027年之前确认外星人存在吗？」的定价是 1.4c，也就是 1.4% 的概率 —— 成交额 $48M。
 （图 1 是它，图 2 是今天最离谱的三个，图 3 是我在记什么）
 
-· Will the US confirm that aliens exist before 2027?
+· 美国会在2027年之前确认外星人存在吗？
 　押「会」1.4c · 成交 $48M · 30 天后到期
-· Will the Iranian regime fall before 2027?
+· 伊朗政权会在2027年之前垮台吗？
 　押「会」1.4c · 成交 $31M · 30 天后到期
-· Will there be no change in Fed interest rates after the December 2026 meeting?
+· 2026 年 12 月会议后美联储利率不会发生变化吗？
 　押「会」1.8c · 成交 $22M · 8 天后到期
 
 今天 Polymarket 上有 285 个合约的弱侧报价在 1–10 美分之间，其中 97 个不到 2 美分。

@@ -2,48 +2,49 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge"><style>
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{width:1080px;height:1920px;overflow:hidden}
-  body{background:#0b0f15;color:#e9eef6;font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;
+  body{background:#ffffff;color:#0f172a;font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;
        -webkit-font-smoothing:antialiased}
-  .s{position:relative;width:1080px;height:1920px;display:flex;flex-direction:column;overflow:hidden}
+  .s{position:relative;width:1080px;height:1920px;display:flex;flex-direction:column;overflow:hidden;
+     background:#ffffff}
   .bar{position:absolute;top:0;left:0;right:0;height:6px;
-       background:linear-gradient(90deg,#2f6bff,#6ea8ff 55%,rgba(110,168,255,0))}
-  .kicker{font-size:24px;letter-spacing:8px;color:#6f7f96;font-family:Consolas,monospace}
+       background:linear-gradient(90deg,#2563eb,#60a5fa 55%,rgba(96,165,250,0))}
+  .kicker{font-size:23px;letter-spacing:7px;color:#98a2b3;font-family:Consolas,monospace}
   .pad{padding:0 84px;position:relative}
-  .pad.top{padding-top:140px;flex:1}
+  .pad.top{padding-top:140px;padding-bottom:34px;flex:1}
   .foot{display:flex;justify-content:space-between;align-items:flex-end;
-        font-size:22px;color:#5f6e84;font-family:Consolas,monospace;letter-spacing:1px;
+        font-size:22px;color:#98a2b3;font-family:Consolas,monospace;letter-spacing:1px;
         padding-bottom:78px}
 
-  .glow{position:absolute;top:-340px;right:-320px;width:1200px;height:1200px;
-    background:radial-gradient(circle,rgba(47,107,255,.42),rgba(47,107,255,0) 62%)}
   .top{display:flex;flex-direction:column}
-  .kicker{padding-top:6px}
-  .label{font-size:32px;color:#7aa8ff;font-weight:700;margin-top:56px;letter-spacing:1px}
-  h1{font-size:68px;line-height:1.3;font-weight:800;letter-spacing:-1.2px;margin-top:26px;
-     color:#f2f6fc;max-width:920px}
+  .label{font-size:31px;color:#2563eb;font-weight:700;margin-top:54px;letter-spacing:1px}
+  h1{font-size:64px;line-height:1.34;font-weight:800;letter-spacing:-1px;margin-top:24px;color:#0f172a;max-width:920px}
+  .en{font-size:23px;color:#98a2b3;line-height:1.5;margin-top:18px;max-width:880px;
+      max-height:70px;overflow:hidden}
+  .lede{font-size:29px;color:#667085;margin-top:26px;line-height:1.6}
   .price{flex:1;display:flex;flex-direction:column;justify-content:center}
-  .lede{font-size:31px;color:#8b9bb3;margin-top:40px;line-height:1.6}
   .pline{white-space:nowrap}
-  .num{font-family:Consolas,monospace;font-size:204px;line-height:.9;font-weight:700;color:#5b8bff;letter-spacing:-10px}
-  .unit{font-size:52px;color:#8aa8e8;margin-left:8px;font-weight:700}
-  .cap{font-size:34px;color:#dfe7f2;margin-top:26px;line-height:1.5}
-  .stats{display:flex;gap:0;margin-top:auto;padding-bottom:14px;border-top:1px solid #1d2735;padding-top:44px}
-  .st{flex:1;border-right:1px solid #1d2735}
-  .st:last-child{border-right:0}
-  .k{font-size:25px;color:#7c8ba1;letter-spacing:1px}
-  .v{font-family:Consolas,monospace;font-size:46px;color:#dfe7f2;font-weight:700;margin-top:12px}
-  .foot div:first-child{color:#7c8ba1}</style></head>
+  .num{font-family:Consolas,monospace;font-size:196px;line-height:.9;font-weight:700;color:#2563eb;letter-spacing:-8px}
+  .unit{font-size:48px;color:#475467;margin-left:10px;font-weight:700}
+  .cap{font-size:32px;color:#344054;margin-top:26px;line-height:1.5}
+  .mult{font-size:29px;color:#98a2b3;margin-top:16px;line-height:1.55}
+  .stats{display:flex;padding-top:42px;border-top:1px solid #e4e7ec}
+  .st{flex:1;border-right:1px solid #e4e7ec;padding-left:0}
+  .st:last-child{border-right:0;padding-left:36px}
+  .st:nth-child(2){padding-left:36px}
+  .k{font-size:24px;color:#98a2b3;letter-spacing:1px}
+  .v{font-family:Consolas,monospace;font-size:44px;color:#0f172a;font-weight:700;margin-top:10px}</style></head>
 <body><div class="s">
-  <div class="glow"></div>
   <div class="bar"></div>
   <div class="pad top">
     <div class="kicker">PREDICTION MARKETS · DAY 01</div>
     <div class="label">今天最离谱的一个</div>
-    <h1>Will the US confirm that aliens exist before 2027?</h1>
+    <h1>美国会在2027年之前确认外星人存在吗？</h1>
+    <div class="en">Will the US confirm that aliens exist before 2027?</div>
     <div class="lede">今天入库的 97 个合约里，它成交最大、价格最低</div>
     <div class="price"><div class="pline">
       <span class="num">1.4</span><span class="unit">美分</span></div>
       <div class="cap">押「会」的价格 —— 市场认为它几乎不会发生</div>
+      <div class="mult">猜中赔 74 倍：花 1 块钱买，真发生就变 74 块</div>
     </div>
     <div class="stats">
       <div class="st"><div class="k">成交额</div><div class="v">$48M</div></div>

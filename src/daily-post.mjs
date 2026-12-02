@@ -15,6 +15,7 @@ import { fileURLToPath } from 'node:url';
 import { readRecords, verifyChain } from './lib/ledger.mjs';
 import { utc8Stamp } from './lib/util.mjs';
 import { buildSeries } from './cards.mjs';
+import { translateAll } from './translate.mjs';
 
 const ROOT = path.resolve(process.env.PM_ROOT || path.join(path.dirname(fileURLToPath(import.meta.url)), '..'));
 const OUT = path.join(ROOT, 'out');
@@ -123,7 +124,7 @@ function galleryHtml({ day, stamp, picks, caption }) {
 </div></body></html>`;
 }
 
-function main() {
+async function main() {
   const snaps = readRecords(ROOT, 'snapshot');
   if (!snaps.length) {
     console.error('[post] no snapshot yet');
@@ -136,14 +137,19 @@ function main() {
   const day = snaps.length;
   const pennyCount = snap.markets.filter((m) => m.underdogPrice <= 0.02).length;
 
+  // Chinese wording for the three questions. Cached, so a market keeps the
+  // same translation every day it appears.
+  const zh = await translateAll(picks.map((p) => p.question));
+  for (const p of picks) p.zh = zh.get(p.question) || null;
+
   // --- caption -------------------------------------------------------------
   const lead = picks[0];
   const lines = [];
-  lines.push(`今天市场给「${lead.question}」的定价是 ${cents(lead.underdogPrice)}，也就是 ${(lead.underdogPrice * 100).toFixed(1)}% 的概率 —— 成交额 ${usd(lead.volumeUsd)}。`);
+  lines.push(`今天市场给「${lead.zh || lead.question}」的定价是 ${cents(lead.underdogPrice)}，也就是 ${(lead.underdogPrice * 100).toFixed(1)}% 的概率 —— 成交额 ${usd(lead.volumeUsd)}。`);
   lines.push(`（图 1 是它，图 2 是今天最离谱的三个，图 3 是我在记什么）`);
   lines.push('');
   for (const p of picks) {
-    lines.push(`· ${p.question}`);
+    lines.push(`· ${p.zh || p.question}`);
     lines.push(`　押「${p.underdogSide === 'Yes' ? '会' : '不会'}」${cents(p.underdogPrice)} · 成交 ${usd(p.volumeUsd)} · ${p.days} 天后到期`);
   }
   lines.push('');
@@ -228,10 +234,17 @@ function main() {
   fs.writeFileSync(path.join(OUT, 'card.html'), card, 'utf8');
 
   // Vertical three-part series for TikTok / carousels.
+  const band = { a: 0, b: 0, c: 0 };
+  for (const m of snap.markets) {
+    if (m.underdogPrice <= 0.02) band.a += 1;
+    else if (m.underdogPrice <= 0.05) band.b += 1;
+    else band.c += 1;
+  }
   const seriesFiles = buildSeries(OUT, {
     day,
     total: snap.markets.length,
     penny: pennyCount,
+    band,
     picks,
     head: chain.head,
     entries: chain.entries,

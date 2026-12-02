@@ -2,38 +2,46 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge"><style>
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{width:1080px;height:1920px;overflow:hidden}
-  body{background:#0b0f15;color:#e9eef6;font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;
+  body{background:#ffffff;color:#0f172a;font-family:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;
        -webkit-font-smoothing:antialiased}
-  .s{position:relative;width:1080px;height:1920px;display:flex;flex-direction:column;overflow:hidden}
+  .s{position:relative;width:1080px;height:1920px;display:flex;flex-direction:column;overflow:hidden;
+     background:#ffffff}
   .bar{position:absolute;top:0;left:0;right:0;height:6px;
-       background:linear-gradient(90deg,#2f6bff,#6ea8ff 55%,rgba(110,168,255,0))}
-  .kicker{font-size:24px;letter-spacing:8px;color:#6f7f96;font-family:Consolas,monospace}
+       background:linear-gradient(90deg,#2563eb,#60a5fa 55%,rgba(96,165,250,0))}
+  .kicker{font-size:23px;letter-spacing:7px;color:#98a2b3;font-family:Consolas,monospace}
   .pad{padding:0 84px;position:relative}
-  .pad.top{padding-top:140px;flex:1}
+  .pad.top{padding-top:140px;padding-bottom:34px;flex:1}
   .foot{display:flex;justify-content:space-between;align-items:flex-end;
-        font-size:22px;color:#5f6e84;font-family:Consolas,monospace;letter-spacing:1px;
+        font-size:22px;color:#98a2b3;font-family:Consolas,monospace;letter-spacing:1px;
         padding-bottom:78px}
 
-  .kicker{padding-bottom:30px}
-  h2{font-size:82px;font-weight:800;letter-spacing:-2px;line-height:1.16}
+  .kicker{padding-bottom:28px}
   .top{display:flex;flex-direction:column}
-  .sub{font-size:30px;color:#8b9bb3;margin-top:22px;line-height:1.55}
-  .rows{margin-top:70px}
-  .row{display:flex;gap:26px;align-items:flex-start;padding:42px 0;border-top:1px solid #1d2735}
-  .row:last-child{border-bottom:1px solid #1d2735}
-  .n{font-family:Consolas,monospace;font-size:30px;color:#41506a;padding-top:8px;width:52px}
+  h2{font-size:76px;font-weight:800;letter-spacing:-1.5px;line-height:1.18;color:#0f172a}
+  .sub{font-size:28px;color:#667085;margin-top:20px;line-height:1.55}
+  .rows{margin-top:56px}
+  .row{display:flex;gap:26px;align-items:flex-start;padding:38px 0;border-top:1px solid #e4e7ec}
+  .row:last-child{border-bottom:1px solid #e4e7ec}
+  .n{font-family:Consolas,monospace;font-size:29px;color:#c3cad6;padding-top:8px;width:52px}
   .body{flex:1}
-  .q{font-size:37px;line-height:1.34;color:#e3eaf4;font-weight:600;letter-spacing:-.3px}
-  .meta{font-size:25px;color:#7c8ba1;margin-top:14px}
-  .val{text-align:right;min-width:200px}
-  .p{font-family:Consolas,monospace;font-size:62px;font-weight:700;color:#5b8bff;letter-spacing:-2px}
-  .p span{font-size:30px;margin-left:2px;color:#8aa8e8}
-  .v{font-family:Consolas,monospace;font-size:26px;color:#7c8ba1;margin-top:6px}
-  .total{font-size:31px;color:#8b9bb3;margin-top:52px;line-height:1.5}
-  .total b{color:#7aa8ff;font-family:Consolas,monospace;font-size:35px}
-  .legend{margin-top:auto;padding:34px 0 44px;border-top:1px solid #1d2735}
-  .lk{font-size:24px;color:#5b8bff;letter-spacing:2px;font-weight:700}
-  .lt{font-size:28px;color:#8b9bb3;margin-top:14px;line-height:1.6}</style></head>
+  .q{font-size:35px;line-height:1.4;color:#0f172a;font-weight:600;letter-spacing:-.2px}
+  .meta{font-size:24px;color:#98a2b3;margin-top:13px}
+  .val{text-align:right;min-width:190px}
+  .p{font-family:Consolas,monospace;font-size:58px;font-weight:700;color:#2563eb;letter-spacing:-2px}
+  .p span{font-size:28px;margin-left:2px;color:#7aa2f0}
+  .v{font-family:Consolas,monospace;font-size:25px;color:#98a2b3;margin-top:6px}
+  .total{font-size:29px;color:#475467;margin-top:44px;line-height:1.5}
+  .total b{color:#2563eb;font-family:Consolas,monospace;font-size:33px}
+  .dist{margin-top:52px}
+  .dk{font-size:25px;color:#98a2b3}
+  .dbar{display:flex;height:22px;border-radius:11px;overflow:hidden;margin-top:18px;background:#f2f4f7}
+  .seg{height:100%}
+  .dlegend{display:flex;gap:34px;margin-top:16px;font-size:24px;color:#667085}
+  .dlegend b{color:#0f172a;font-family:Consolas,monospace;font-size:26px;margin-left:4px}
+  .dlegend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:middle}
+  .legend{margin-top:auto;padding:30px 32px;background:#f8fafc;border:1px solid #eaecf0;border-radius:12px;margin-bottom:16px}
+  .lk{font-size:23px;color:#2563eb;letter-spacing:2px;font-weight:700}
+  .lt{font-size:27px;color:#475467;margin-top:12px;line-height:1.62}</style></head>
 <body><div class="s">
   <div class="bar"></div>
   <div class="pad top">
@@ -44,7 +52,7 @@
       <div class="row">
         <div class="n">01</div>
         <div class="body">
-          <div class="q">Will the US confirm that aliens exist before 2027?</div>
+          <div class="q">美国会在2027年之前确认外星人存在吗？</div>
           <div class="meta">押「会」· 30 天后到期</div>
         </div>
         <div class="val"><div class="p">1.4<span>c</span></div><div class="v">$48M</div></div>
@@ -52,7 +60,7 @@
       <div class="row">
         <div class="n">02</div>
         <div class="body">
-          <div class="q">Will the Iranian regime fall before 2027?</div>
+          <div class="q">伊朗政权会在2027年之前垮台吗？</div>
           <div class="meta">押「会」· 30 天后到期</div>
         </div>
         <div class="val"><div class="p">1.4<span>c</span></div><div class="v">$31M</div></div>
@@ -60,13 +68,27 @@
       <div class="row">
         <div class="n">03</div>
         <div class="body">
-          <div class="q">Will there be no change in Fed interest rates after the December 2026 meeting?</div>
+          <div class="q">2026 年 12 月会议后美联储利率不会发生变化吗？</div>
           <div class="meta">押「会」· 8 天后到期</div>
         </div>
         <div class="val"><div class="p">1.8<span>c</span></div><div class="v">$22M</div></div>
       </div></div>
     <div class="total">三条合计成交 <b>$101M</b>，价格全在 2 美分以内</div>
+    
+    <div class="dist">
+      <div class="dk">今日入库 285 个合约，按弱侧价格分布</div>
+      <div class="dbar">
+        <div class="seg" style="width:34.03508771929825%;background:#2563eb"></div>
+        <div class="seg" style="width:35.08771929824561%;background:#7aa2f0"></div>
+        <div class="seg" style="width:30.87719298245614%;background:#cdd9ee"></div>
+      </div>
+      <div class="dlegend">
+        <span><i style="background:#2563eb"></i>1–2 美分 <b>97</b></span>
+        <span><i style="background:#7aa2f0"></i>2–5 美分 <b>100</b></span>
+        <span><i style="background:#cdd9ee"></i>5–10 美分 <b>88</b></span>
+      </div>
+    </div>
     <div class="legend"><div class="lk">读法</div>
       <div class="lt">价格就是市场给的概率：1.4 美分 = 1.4% 的概率。花 1.4 美分买一股，猜中结算 100 美分。</div></div>
   </div>
-  <div class="pad foot"><div>02 / 03</div><div>2026-12-02 16:57 · 数据 Polymarket</div></div></div></body></html>
+  <div class="pad foot"><div>02 / 03</div><div>2026-12-02 17:07 · 数据 Polymarket</div></div></div></body></html>
