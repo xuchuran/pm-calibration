@@ -8,3 +8,4 @@ node_modules/
 
 # card.png is a publishing artifact regenerated daily; keeping it out keeps the repo small
 out/card.png
+out/card-*.png
