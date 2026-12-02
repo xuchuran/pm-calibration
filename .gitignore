@@ -5,3 +5,6 @@ node_modules/
 # out/ is committed on purpose: dashboard.html is the human-readable half of the
 # record. snapshots/ , settlements/ and index/ are the record itself.
 !out/
+
+# card.png is a publishing artifact regenerated daily; keeping it out keeps the repo small
+out/card.png
