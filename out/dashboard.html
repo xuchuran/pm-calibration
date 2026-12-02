@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>预测市场极限价格校准记录 · Extreme-price calibration record</title>
+<style>
+  :root{--ink:#12161c;--mid:#5b6673;--line:#e3e7ee;--bg:#fbfcfd;--card:#fff;--blue:#1b4dd6;--red:#c0392b;--green:#0f7a4e;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC","Segoe UI",sans-serif;
+    -webkit-font-smoothing:antialiased;line-height:1.55;}
+  .wrap{max-width:1180px;margin:0 auto;padding:44px 34px 70px}
+  header{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;
+    border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:30px;flex-wrap:wrap}
+  h1{margin:0;font-size:33px;letter-spacing:-.4px;font-weight:800}
+  .sub{color:var(--mid);font-size:14px;margin-top:6px;letter-spacing:.3px}
+  .badge{display:inline-block;padding:7px 13px;border-radius:5px;font-size:12px;font-weight:700;letter-spacing:.9px;
+    font-family:ui-monospace,Consolas,monospace}
+  .badge.ok{background:#e8f5ee;color:var(--green);border:1px solid #bfe3d0}
+  .badge.bad{background:#fdecea;color:var(--red);border:1px solid #f5c6c1}
+  .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:34px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:17px 18px}
+  .kpi .k{font-size:12px;color:var(--mid);letter-spacing:.5px;margin-bottom:7px}
+  .kpi .v{font-size:27px;font-weight:800;letter-spacing:-.6px;font-variant-numeric:tabular-nums}
+  .kpi .v small{font-size:13px;font-weight:600;color:var(--mid);margin-left:3px}
+  .kpi .n{font-size:11.5px;color:#9aa4b1;margin-top:4px}
+  h2{font-size:16px;margin:36px 0 14px;letter-spacing:.2px;display:flex;align-items:baseline;gap:10px}
+  h2 span{font-size:12px;color:var(--mid);font-weight:500;letter-spacing:.2px}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:9px;overflow:hidden}
+  th{background:#f4f6f9;font-size:11.5px;color:var(--mid);text-align:left;padding:11px 13px;font-weight:700;letter-spacing:.4px;border-bottom:1px solid var(--line)}
+  td{font-size:13px;padding:11px 13px;border-bottom:1px solid #eef1f5;vertical-align:middle}
+  tr:last-child td{border-bottom:none}
+  .num{text-align:right;font-variant-numeric:tabular-nums;font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:12.5px}
+  .strong{font-weight:700;color:var(--ink)}
+  .pos{color:var(--green);font-weight:700}
+  .neg{color:var(--red);font-weight:700}
+  .q{max-width:430px;line-height:1.4}
+  .tag{font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:4px;letter-spacing:.5px;white-space:nowrap}
+  .tag.win{background:#e8f5ee;color:var(--green)}
+  .tag.lose{background:#fdecea;color:var(--red)}
+  .empty{text-align:center;color:var(--mid);padding:34px 20px;font-size:13.5px}
+  .muted{color:#9aa4b1;font-size:12px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:22px 24px}
+  .note{font-size:12.5px;color:var(--mid);line-height:1.7;margin-top:14px}
+  footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:11.5px;color:#9aa4b1;
+    display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-family:ui-monospace,Consolas,monospace}
+  @media(max-width:860px){.kpis{grid-template-columns:repeat(2,1fr)}h1{font-size:25px}.wrap{padding:28px 18px 50px}}
+</style></head>
+<body><div class="wrap">
+<header>
+  <div>
+    <h1>预测市场极限价格校准记录</h1>
+    <div class="sub">Extreme-price calibration record · Polymarket · 结果出来之前先记录，事后对账</div>
+  </div>
+  <div><span class="badge ok">CHAIN PASS · 1 records</span></div>
+</header>
+
+<div class="kpis">
+  <div class="kpi"><div class="k">已记录合约 / recorded</div><div class="v">285</div><div class="n">窗口 2026-12-02 → 2026-12-02</div></div>
+  <div class="kpi"><div class="k">已结算 / settled</div><div class="v">0</div><div class="n">待结算 285</div></div>
+  <div class="kpi"><div class="k">长尾均价 / mean price</div><div class="v">—</div><div class="n">记录时的弱侧报价</div></div>
+  <div class="kpi"><div class="k">长尾实际胜率 / realised</div><div class="v">—</div><div class="n">等待首批结算</div></div>
+  <div class="kpi"><div class="k">校准差 / calibration gap</div><div class="v ">—</div><div class="n">实际胜率 − 隐含概率</div></div>
+</div>
+
+<h2>按价位分档 <span>Calibration by price bucket · 同一批结算合约的两侧</span></h2>
+<table>
+  <thead><tr>
+    <th>长尾价位 / bucket</th><th class="num">已入库</th><th class="num">已结算 n</th><th class="num">隐含概率</th><th class="num">实际胜率</th>
+    <th class="num">校准差</th><th class="num">押长尾 每$1</th><th class="num">押热门 每$1</th>
+  </tr></thead>
+  <tbody><tr>
+      <td class="num strong">1–2c</td>
+      <td class="num">94</td>
+      <td class="num">0</td>
+      <td class="num">—</td>
+      <td class="num">—</td>
+      <td class="num ">—</td>
+      <td class="num ">—</td>
+      <td class="num ">—</td>
+    </tr><tr>
+      <td class="num strong">2–5c</td>
+      <td class="num">102</td>
+      <td class="num">0</td>
+      <td class="num">—</td>
+      <td class="num">—</td>
+      <td class="num ">—</td>
+      <td class="num ">—</td>
+      <td class="num ">—</td>
+    </tr><tr>
+      <td class="num strong">5–10c</td>
+      <td class="num">89</td>
+      <td class="num">0</td>
+      <td class="num">—</td>
+      <td class="num">—</td>
+      <td class="num ">—</td>
+      <td class="num ">—</td>
+      <td class="num ">—</td>
+    </tr></tbody>
+</table>
+<div class="note">
+  「已入库」= 累计快照里落入该价位、尚待结算的合约数；「已结算 n」= 其中已出结果的数量，n &lt; 30 的档位说明不了问题。<br>
+  「押长尾」= 以记录价买入弱侧；「押热门」= 以 1−弱侧价 买入强侧。两列来自同一批合约，互为镜像：
+  长尾每美元亏的，正是热门每美元赚的。费用、滑点、成交深度均未计入，所以这里的数字是<b>上限</b>，不是可实现收益。
+</div>
+
+<h2>校准曲线 <span>Implied vs realised, per bucket</span></h2>
+<div class="panel"><div style="padding:40px 8px;text-align:center;color:#5b6673;font-size:13.5px;line-height:1.9">
+         曲线要等第一批合约出结果才有意义 —— 目前 285 个合约已入库、0 个已结算。<br>
+         <span class="muted">The curve needs resolved contracts. 285 recorded, 0 settled so far.</span>
+       </div></div>
+
+<h2>最近结算 <span>Latest resolved contracts</span></h2>
+<table>
+  <thead><tr><th>合约 / market</th><th class="num">弱侧</th><th class="num">记录价</th><th class="num">结果</th><th class="num">每$1</th><th>判定</th></tr></thead>
+  <tbody><tr><td colspan="6" class="empty">尚无已结算合约 —— 采集从今天开始，合约到期并结算后此处会自动填充。<br><span class="muted">No settled contracts yet. The record starts today; this table fills as markets resolve.</span></td></tr></tbody>
+</table>
+
+<h2>采集状态 <span>Collection status</span></h2>
+<div class="panel">
+  <table>
+    <thead><tr><th>日期 / date</th><th class="num">合约数</th><th class="num">最便宜弱侧</th><th class="num">最快到期</th><th>链上哈希</th></tr></thead>
+    <tbody><tr>
+        <td class="strong">2026-12-02</td>
+        <td class="num">285</td>
+        <td class="num">1.0c</td>
+        <td class="num">2026-12-02</td>
+        <td class="num muted">5764f8ade0b34683…</td>
+      </tr></tbody>
+  </table>
+  <div class="note">最近一次采集：2026-12-02T07:21:34.649Z · 链头：<code>5764f8ade0b34683123dff96…</code> · 复算：<code>node verify-ledger.mjs</code></div>
+</div>
+
+<footer>
+  <div>generated 2026-12-02 15:27 UTC+8 · source: gamma-api.polymarket.com</div>
+  <div>链头 5764f8ade0b34683123d… · 1 records</div>
+</footer>
+</div></body></html>

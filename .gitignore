@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.DS_Store
+
+# out/ is committed on purpose: dashboard.html is the human-readable half of the
+# record. snapshots/ , settlements/ and index/ are the record itself.
+!out/

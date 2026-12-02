@@ -1,0 +1,15 @@
+{
+  "name": "pm-calibration",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Forward-recorded, hash-chained calibration record of Polymarket extreme-price contracts.",
+  "scripts": {
+    "snapshot": "node src/snapshot.mjs",
+    "settle": "node src/settle.mjs",
+    "report": "node src/report.mjs",
+    "verify": "node verify-ledger.mjs",
+    "daily": "node src/snapshot.mjs && node src/settle.mjs && node src/report.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

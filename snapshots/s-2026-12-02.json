@@ -1,0 +1,2871 @@
+{
+  "schema": "pm-calibration/snapshot/v1",
+  "kind": "snapshot",
+  "snapshotDateUtc8": "2026-12-02",
+  "takenAtIso": "2026-12-02T07:21:34.649Z",
+  "source": "https://gamma-api.polymarket.com/markets",
+  "selection": {
+    "venue": "Polymarket",
+    "type": "binary",
+    "maxUnderdogPrice": 0.1,
+    "minUnderdogPrice": 0.01,
+    "minVolumeUsd": 50000,
+    "ordering": "volume24hr desc",
+    "cap": 400,
+    "note": "underdog = the outcome trading below 50c; price recorded is that outcome's own price at fetch time; sub-1c quotes excluded as below tick size"
+  },
+  "marketCount": 285,
+  "markets": [
+    {
+      "marketId": "665374",
+      "question": "Will the U.S. invade Iran before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.037,
+      "favouritePrice": 0.963,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 82194590,
+      "liquidityUsd": 240741
+    },
+    {
+      "marketId": "703257",
+      "question": "Will the US confirm that aliens exist before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0135,
+      "favouritePrice": 0.9865,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 48206496,
+      "liquidityUsd": 1928212
+    },
+    {
+      "marketId": "559664",
+      "question": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0325,
+      "favouritePrice": 0.9675,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 35029699,
+      "liquidityUsd": 241245
+    },
+    {
+      "marketId": "663583",
+      "question": "Will the Iranian regime fall before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0135,
+      "favouritePrice": 0.9865,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 30889807,
+      "liquidityUsd": 404035
+    },
+    {
+      "marketId": "3215007",
+      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0175,
+      "favouritePrice": 0.9825,
+      "endDateIso": "2026-12-09T23:59:00.000Z",
+      "volumeUsd": 21584401,
+      "liquidityUsd": 1222360
+    },
+    {
+      "marketId": "561229",
+      "question": "Will JD Vance win the 2028 US Presidential Election?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0995,
+      "favouritePrice": 0.9005,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 19947595,
+      "liquidityUsd": 877619
+    },
+    {
+      "marketId": "561230",
+      "question": "Will Gavin Newsom win the 2028 US Presidential Election?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0705,
+      "favouritePrice": 0.9295,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 19420429,
+      "liquidityUsd": 465142
+    },
+    {
+      "marketId": "2155000",
+      "question": "Hantavirus pandemic in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0105,
+      "favouritePrice": 0.9895,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 19115992,
+      "liquidityUsd": 108394
+    },
+    {
+      "marketId": "559656",
+      "question": "Will Wes Moore win the 2028 Democratic presidential nomination?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0225,
+      "favouritePrice": 0.9775,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 18931637,
+      "liquidityUsd": 508060
+    },
+    {
+      "marketId": "561985",
+      "question": "Will Brian Kemp win the 2028 Republican presidential nomination?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.02,
+      "favouritePrice": 0.98,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 18783830,
+      "liquidityUsd": 219836
+    },
+    {
+      "marketId": "2176270",
+      "question": "Strait of Hormuz traffic returns to normal by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0185,
+      "favouritePrice": 0.9815,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 18670796,
+      "liquidityUsd": 315504
+    },
+    {
+      "marketId": "3215008",
+      "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0685,
+      "favouritePrice": 0.9315,
+      "endDateIso": "2026-12-09T23:59:00.000Z",
+      "volumeUsd": 18476636,
+      "liquidityUsd": 740570
+    },
+    {
+      "marketId": "559651",
+      "question": "Xi Jinping out before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 17835641,
+      "liquidityUsd": 311555
+    },
+    {
+      "marketId": "3215009",
+      "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.049,
+      "favouritePrice": 0.951,
+      "endDateIso": "2026-12-09T23:59:00.000Z",
+      "volumeUsd": 16330797,
+      "liquidityUsd": 336230
+    },
+    {
+      "marketId": "666861",
+      "question": "Trump out as President before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 15998063,
+      "liquidityUsd": 221202
+    },
+    {
+      "marketId": "559658",
+      "question": "Will Kamala Harris win the 2028 Democratic presidential nomination?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0415,
+      "favouritePrice": 0.9585,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 15207718,
+      "liquidityUsd": 333315
+    },
+    {
+      "marketId": "561996",
+      "question": "Will Tucker Carlson win the 2028 Republican presidential nomination?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0385,
+      "favouritePrice": 0.9615,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 14296749,
+      "liquidityUsd": 294412
+    },
+    {
+      "marketId": "561234",
+      "question": "Will Marco Rubio win the 2028 US Presidential Election?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0895,
+      "favouritePrice": 0.9105,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 14054715,
+      "liquidityUsd": 319882
+    },
+    {
+      "marketId": "561246",
+      "question": "Will Ron DeSantis win the 2028 US Presidential Election?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0545,
+      "favouritePrice": 0.9455,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 13335204,
+      "liquidityUsd": 276243
+    },
+    {
+      "marketId": "559654",
+      "question": "Will Pete Buttigieg win the 2028 Democratic presidential nomination?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0565,
+      "favouritePrice": 0.9435,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 12922390,
+      "liquidityUsd": 583470
+    },
+    {
+      "marketId": "701502",
+      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.086,
+      "favouritePrice": 0.914,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 11777927,
+      "liquidityUsd": 131974
+    },
+    {
+      "marketId": "561239",
+      "question": "Will Kamala Harris win the 2028 US Presidential Election?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0295,
+      "favouritePrice": 0.9705,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 10036400,
+      "liquidityUsd": 335305
+    },
+    {
+      "marketId": "561232",
+      "question": "Will Pete Buttigieg win the 2028 US Presidential Election?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0335,
+      "favouritePrice": 0.9665,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 8931984,
+      "liquidityUsd": 280091
+    },
+    {
+      "marketId": "561252",
+      "question": "Will Dwayne 'The Rock' Johnson win the 2028 US Presidential Election?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0155,
+      "favouritePrice": 0.9845,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 8733194,
+      "liquidityUsd": 221748
+    },
+    {
+      "marketId": "3128886",
+      "question": "US announces end of Iranian blockade by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.073,
+      "favouritePrice": 0.927,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 7467454,
+      "liquidityUsd": 113391
+    },
+    {
+      "marketId": "1469737",
+      "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
+      "underdogSide": "No",
+      "underdogPrice": 0.046,
+      "favouritePrice": 0.954,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 7358504,
+      "liquidityUsd": 61238
+    },
+    {
+      "marketId": "1535973",
+      "question": "Iran leadership change by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.045,
+      "favouritePrice": 0.955,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 6873104,
+      "liquidityUsd": 112885
+    },
+    {
+      "marketId": "562005",
+      "question": "Will Thomas Massie win the 2028 Republican presidential nomination?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0215,
+      "favouritePrice": 0.9785,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 6505552,
+      "liquidityUsd": 296410
+    },
+    {
+      "marketId": "1144471",
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.018,
+      "favouritePrice": 0.982,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 6314595,
+      "liquidityUsd": 51369
+    },
+    {
+      "marketId": "1107582",
+      "question": "US strike on Cuba by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0465,
+      "favouritePrice": 0.9535,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 5642730,
+      "liquidityUsd": 39935
+    },
+    {
+      "marketId": "679034",
+      "question": "Will Dominique de Villepin win the 2027 French presidential election?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0135,
+      "favouritePrice": 0.9865,
+      "endDateIso": "2027-04-19T03:59:00.000Z",
+      "volumeUsd": 4994637,
+      "liquidityUsd": 250493
+    },
+    {
+      "marketId": "2696747",
+      "question": "US-Iran Final Nuclear Deal by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.02,
+      "favouritePrice": 0.98,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 4982587,
+      "liquidityUsd": 129420
+    },
+    {
+      "marketId": "1105744",
+      "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0895,
+      "favouritePrice": 0.9105,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 4754489,
+      "liquidityUsd": 69662
+    },
+    {
+      "marketId": "679029",
+      "question": "Will Raphaël Glucksmann win the 2027 French presidential election?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0115,
+      "favouritePrice": 0.9885,
+      "endDateIso": "2027-04-19T03:59:00.000Z",
+      "volumeUsd": 4672657,
+      "liquidityUsd": 486003
+    },
+    {
+      "marketId": "679028",
+      "question": "Will François Hollande win the 2027 French presidential election?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0475,
+      "favouritePrice": 0.9525,
+      "endDateIso": "2027-04-19T03:59:00.000Z",
+      "volumeUsd": 4453088,
+      "liquidityUsd": 275957
+    },
+    {
+      "marketId": "679019",
+      "question": "Will Jordan Bardella win the 2027 French presidential election?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2027-04-19T03:59:00.000Z",
+      "volumeUsd": 4391209,
+      "liquidityUsd": 246099
+    },
+    {
+      "marketId": "679021",
+      "question": "Will Édouard Philippe win the 2027 French presidential election?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2027-04-19T03:59:00.000Z",
+      "volumeUsd": 4340789,
+      "liquidityUsd": 289622
+    },
+    {
+      "marketId": "701503",
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0325,
+      "favouritePrice": 0.9675,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 4296241,
+      "liquidityUsd": 153539
+    },
+    {
+      "marketId": "1090496",
+      "question": "NATO x Russia military clash by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.095,
+      "favouritePrice": 0.905,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 4193626,
+      "liquidityUsd": 66307
+    },
+    {
+      "marketId": "567689",
+      "question": "Zelenskyy out as Ukraine president by end of 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 4156063,
+      "liquidityUsd": 84351
+    },
+    {
+      "marketId": "1345531",
+      "question": "Will Bitcoin reach $90,000 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.012,
+      "favouritePrice": 0.988,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 4102787,
+      "liquidityUsd": 172697
+    },
+    {
+      "marketId": "2374271",
+      "question": "Will Ukraine recapture Crimean territory by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.011,
+      "favouritePrice": 0.989,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 3887487,
+      "liquidityUsd": 94781
+    },
+    {
+      "marketId": "1339768",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0535,
+      "favouritePrice": 0.9465,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 3873077,
+      "liquidityUsd": 125225
+    },
+    {
+      "marketId": "2243897",
+      "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.075,
+      "favouritePrice": 0.925,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 3791876,
+      "liquidityUsd": 73426
+    },
+    {
+      "marketId": "559703",
+      "question": "Will Chris Van Hollen win the 2028 Democratic presidential nomination?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2028-11-08T04:59:00.000Z",
+      "volumeUsd": 3773768,
+      "liquidityUsd": 283834
+    },
+    {
+      "marketId": "2771335",
+      "question": "Will Manchester City win the 2026-27 English Premier League (EPL) Championship?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0535,
+      "favouritePrice": 0.9465,
+      "endDateIso": "2027-05-30T23:59:00.000Z",
+      "volumeUsd": 3660166,
+      "liquidityUsd": 187732
+    },
+    {
+      "marketId": "677407",
+      "question": "China x Taiwan military clash before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0145,
+      "favouritePrice": 0.9855,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 3588678,
+      "liquidityUsd": 61070
+    },
+    {
+      "marketId": "2154920",
+      "question": "Will GameStop acquire eBay?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.015,
+      "favouritePrice": 0.985,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 3576367,
+      "liquidityUsd": 61189
+    },
+    {
+      "marketId": "1811265",
+      "question": "Pete Hegseth out as Secretary of Defense by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.065,
+      "favouritePrice": 0.935,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 3446998,
+      "liquidityUsd": 65841
+    },
+    {
+      "marketId": "2126461",
+      "question": "Will Crude Oil reach a new all-time high by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.021,
+      "favouritePrice": 0.979,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 3379327,
+      "liquidityUsd": 124105
+    },
+    {
+      "marketId": "665224",
+      "question": "Ukraine signs peace deal with Russia by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0345,
+      "favouritePrice": 0.9655,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 3065809,
+      "liquidityUsd": 73500
+    },
+    {
+      "marketId": "1105742",
+      "question": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.075,
+      "favouritePrice": 0.925,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 2909443,
+      "liquidityUsd": 153421
+    },
+    {
+      "marketId": "4662693",
+      "question": "Will Anthropic announce bankruptcy by December 31, 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.075,
+      "favouritePrice": 0.925,
+      "endDateIso": "2028-01-01T04:59:00.000Z",
+      "volumeUsd": 2909010,
+      "liquidityUsd": 131945
+    },
+    {
+      "marketId": "1357383",
+      "question": "Will the Houston Texans win the 2027 NFL league championship?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0135,
+      "favouritePrice": 0.9865,
+      "endDateIso": "2027-04-01T03:59:00.000Z",
+      "volumeUsd": 2908374,
+      "liquidityUsd": 105078
+    },
+    {
+      "marketId": "2757891",
+      "question": "Will Aleksandar Vučić be the next Prime Minister of Serbia?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.011,
+      "favouritePrice": 0.989,
+      "endDateIso": "2028-07-01T03:59:00.000Z",
+      "volumeUsd": 2798040,
+      "liquidityUsd": 71137
+    },
+    {
+      "marketId": "4620900",
+      "question": "Another Fed rate hike in 2026?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0225,
+      "favouritePrice": 0.9775,
+      "endDateIso": "2026-12-10T04:59:00.000Z",
+      "volumeUsd": 2763015,
+      "liquidityUsd": 82553
+    },
+    {
+      "marketId": "2006983",
+      "question": "US obtains Iranian enriched uranium by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0115,
+      "favouritePrice": 0.9885,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 2742510,
+      "liquidityUsd": 73098
+    },
+    {
+      "marketId": "701553",
+      "question": "Will Ethereum dip to $1,000 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0535,
+      "favouritePrice": 0.9465,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 2702244,
+      "liquidityUsd": 84219
+    },
+    {
+      "marketId": "559706",
+      "question": "Will Abdul El-Sayed win the 2028 Democratic presidential nomination?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0195,
+      "favouritePrice": 0.9805,
+      "endDateIso": "2028-11-07T00:00:00.000Z",
+      "volumeUsd": 2701086,
+      "liquidityUsd": 237528
+    },
+    {
+      "marketId": "1731346",
+      "question": "Iran agrees to surrender enriched uranium stockpile by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.012,
+      "favouritePrice": 0.988,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 2668826,
+      "liquidityUsd": 65907
+    },
+    {
+      "marketId": "609655",
+      "question": "US recession by end of 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0155,
+      "favouritePrice": 0.9845,
+      "endDateIso": "2027-01-31T00:00:00.000Z",
+      "volumeUsd": 2582055,
+      "liquidityUsd": 64267
+    },
+    {
+      "marketId": "676739",
+      "question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.05,
+      "favouritePrice": 0.95,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 2482961,
+      "liquidityUsd": 110735
+    },
+    {
+      "marketId": "2853074",
+      "question": "Bab el-Mandeb Strait effectively closed by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.035,
+      "favouritePrice": 0.965,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 2371177,
+      "liquidityUsd": 154305
+    },
+    {
+      "marketId": "1469758",
+      "question": "Will Alireza Arafi be head of state in Iran end of 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0175,
+      "favouritePrice": 0.9825,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 2369689,
+      "liquidityUsd": 98610
+    },
+    {
+      "marketId": "1357380",
+      "question": "Will the Denver Broncos win the 2027 NFL league championship?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0385,
+      "favouritePrice": 0.9615,
+      "endDateIso": "2027-04-01T03:59:00.000Z",
+      "volumeUsd": 2267071,
+      "liquidityUsd": 141607
+    },
+    {
+      "marketId": "5880782",
+      "question": "France declares state of emergency by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0115,
+      "favouritePrice": 0.9885,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 2261746,
+      "liquidityUsd": 45124
+    },
+    {
+      "marketId": "562016",
+      "question": "Will John McEntee win the 2028 Republican presidential nomination?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.037,
+      "favouritePrice": 0.963,
+      "endDateIso": "2028-11-07T00:00:00.000Z",
+      "volumeUsd": 2243609,
+      "liquidityUsd": 526964
+    },
+    {
+      "marketId": "2243313",
+      "question": "Will Golden State Warriors win the 2027 NBA Finals?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.018,
+      "favouritePrice": 0.982,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 2204153,
+      "liquidityUsd": 205914
+    },
+    {
+      "marketId": "2264328",
+      "question": "Russia x Ukraine ceasefire by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.022,
+      "favouritePrice": 0.978,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 2154435,
+      "liquidityUsd": 76783
+    },
+    {
+      "marketId": "2299952",
+      "question": "Will Anthropic's valuation hit (HIGH) $3.0T by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0195,
+      "favouritePrice": 0.9805,
+      "endDateIso": "2027-01-05T04:59:00.000Z",
+      "volumeUsd": 2036639,
+      "liquidityUsd": 68667
+    },
+    {
+      "marketId": "2243322",
+      "question": "Will Portland Trail Blazers win the 2027 NBA Finals?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0425,
+      "favouritePrice": 0.9575,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 1925933,
+      "liquidityUsd": 146058
+    },
+    {
+      "marketId": "676741",
+      "question": "Will Apple be the largest company in the world by market cap on December 31?",
+      "underdogSide": "No",
+      "underdogPrice": 0.071,
+      "favouritePrice": 0.929,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 1915799,
+      "liquidityUsd": 75133
+    },
+    {
+      "marketId": "1321561",
+      "question": "Will SpaceX have the highest IPO Market Cap 2026?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2027-01-02T04:59:00.000Z",
+      "volumeUsd": 1906707,
+      "liquidityUsd": 112927
+    },
+    {
+      "marketId": "2243314",
+      "question": "Will Houston Rockets win the 2027 NBA Finals?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.058,
+      "favouritePrice": 0.942,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 1895274,
+      "liquidityUsd": 181439
+    },
+    {
+      "marketId": "1553591",
+      "question": "Cuban regime falls by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0115,
+      "favouritePrice": 0.9885,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 1890816,
+      "liquidityUsd": 46994
+    },
+    {
+      "marketId": "637910",
+      "question": "Mitch McConnell steps down from Senate before his term ends?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0155,
+      "favouritePrice": 0.9845,
+      "endDateIso": "2027-01-04T04:59:00.000Z",
+      "volumeUsd": 1885211,
+      "liquidityUsd": 58747
+    },
+    {
+      "marketId": "1357391",
+      "question": "Will the Minnesota Vikings win the 2027 NFL league championship?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.046,
+      "favouritePrice": 0.954,
+      "endDateIso": "2027-04-01T03:59:00.000Z",
+      "volumeUsd": 1865671,
+      "liquidityUsd": 93046
+    },
+    {
+      "marketId": "2747434",
+      "question": "Will Hamas agree to disarm by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0525,
+      "favouritePrice": 0.9475,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 1850384,
+      "liquidityUsd": 99429
+    },
+    {
+      "marketId": "1357394",
+      "question": "Will the New York Giants win the 2027 NFL league championship?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2027-04-01T03:59:00.000Z",
+      "volumeUsd": 1837906,
+      "liquidityUsd": 125632
+    },
+    {
+      "marketId": "701554",
+      "question": "Will Ethereum dip to $800 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0185,
+      "favouritePrice": 0.9815,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 1818107,
+      "liquidityUsd": 98176
+    },
+    {
+      "marketId": "3215073",
+      "question": "Kharg Island no longer under Iranian control by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0165,
+      "favouritePrice": 0.9835,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 1799558,
+      "liquidityUsd": 132031
+    },
+    {
+      "marketId": "2243316",
+      "question": "Will Los Angeles Lakers win the 2027 NBA Finals?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0415,
+      "favouritePrice": 0.9585,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 1753875,
+      "liquidityUsd": 201680
+    },
+    {
+      "marketId": "701504",
+      "question": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 1736283,
+      "liquidityUsd": 141915
+    },
+    {
+      "marketId": "2467206",
+      "question": "Will Bitcoin reach $95,000 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.012,
+      "favouritePrice": 0.988,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 1672313,
+      "liquidityUsd": 106846
+    },
+    {
+      "marketId": "677396",
+      "question": "Iran Nuke before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0135,
+      "favouritePrice": 0.9865,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 1660858,
+      "liquidityUsd": 84364
+    },
+    {
+      "marketId": "2243318",
+      "question": "Will Minnesota Timberwolves win the 2027 NBA Finals?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0825,
+      "favouritePrice": 0.9175,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 1636963,
+      "liquidityUsd": 225173
+    },
+    {
+      "marketId": "2243296",
+      "question": "Will Atlanta Hawks win the 2027 NBA Finals?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0165,
+      "favouritePrice": 0.9835,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 1611899,
+      "liquidityUsd": 330975
+    },
+    {
+      "marketId": "2243297",
+      "question": "Will Boston Celtics win the 2027 NBA Finals?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.085,
+      "favouritePrice": 0.915,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 1557491,
+      "liquidityUsd": 206000
+    },
+    {
+      "marketId": "2243304",
+      "question": "Will Miami Heat win the 2027 NBA Finals?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0365,
+      "favouritePrice": 0.9635,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 1541525,
+      "liquidityUsd": 289162
+    },
+    {
+      "marketId": "687642",
+      "question": "China x Japan military clash before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 1527339,
+      "liquidityUsd": 51487
+    },
+    {
+      "marketId": "2243312",
+      "question": "Will Denver Nuggets win the 2027 NBA Finals?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0255,
+      "favouritePrice": 0.9745,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 1489703,
+      "liquidityUsd": 335665
+    },
+    {
+      "marketId": "2243301",
+      "question": "Will Cleveland Cavaliers win the 2027 NBA Finals?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0175,
+      "favouritePrice": 0.9825,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 1454636,
+      "liquidityUsd": 386069
+    },
+    {
+      "marketId": "2243302",
+      "question": "Will Detroit Pistons win the 2027 NBA Finals?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0375,
+      "favouritePrice": 0.9625,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 1448343,
+      "liquidityUsd": 189341
+    },
+    {
+      "marketId": "1168140",
+      "question": "Will the upper bound of the target federal funds rate be 4.0% at the end of 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0155,
+      "favouritePrice": 0.9845,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 1410378,
+      "liquidityUsd": 41729
+    },
+    {
+      "marketId": "665531",
+      "question": "Metamask FDV above $700M one day after launch?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.012,
+      "favouritePrice": 0.988,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 1407670,
+      "liquidityUsd": 25570
+    },
+    {
+      "marketId": "2243309",
+      "question": "Will Toronto Raptors win the 2027 NBA Finals?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0305,
+      "favouritePrice": 0.9695,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 1402179,
+      "liquidityUsd": 175409
+    },
+    {
+      "marketId": "2243303",
+      "question": "Will Indiana Pacers win the 2027 NBA Finals?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 1380082,
+      "liquidityUsd": 154515
+    },
+    {
+      "marketId": "6884119",
+      "question": "Jensen Huang divorce by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0455,
+      "favouritePrice": 0.9545,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 1370647,
+      "liquidityUsd": 69652
+    },
+    {
+      "marketId": "788518",
+      "question": "New pandemic in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.014,
+      "favouritePrice": 0.986,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 1336967,
+      "liquidityUsd": 51291
+    },
+    {
+      "marketId": "701549",
+      "question": "Will Ethereum reach $3,500 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0105,
+      "favouritePrice": 0.9895,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 1269704,
+      "liquidityUsd": 103181
+    },
+    {
+      "marketId": "7287077",
+      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.053,
+      "favouritePrice": 0.947,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 1252816,
+      "liquidityUsd": 70900
+    },
+    {
+      "marketId": "1469734",
+      "question": "Will there be no Head of State in Iran end of 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.019,
+      "favouritePrice": 0.981,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 1227774,
+      "liquidityUsd": 94334
+    },
+    {
+      "marketId": "1339769",
+      "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0175,
+      "favouritePrice": 0.9825,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 1215121,
+      "liquidityUsd": 148410
+    },
+    {
+      "marketId": "3215011",
+      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.024,
+      "favouritePrice": 0.976,
+      "endDateIso": "2027-01-28T04:59:00.000Z",
+      "volumeUsd": 1179932,
+      "liquidityUsd": 144873
+    },
+    {
+      "marketId": "1028586",
+      "question": "Variational FDV above $500M one day after launch?",
+      "underdogSide": "No",
+      "underdogPrice": 0.09,
+      "favouritePrice": 0.91,
+      "endDateIso": "2028-01-01T05:00:00.000Z",
+      "volumeUsd": 1175213,
+      "liquidityUsd": 63736
+    },
+    {
+      "marketId": "2657589",
+      "question": "Will 1 Fed rate hike happen in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0185,
+      "favouritePrice": 0.9815,
+      "endDateIso": "2026-12-31T23:59:00.000Z",
+      "volumeUsd": 1158522,
+      "liquidityUsd": 87009
+    },
+    {
+      "marketId": "2772172",
+      "question": "Will Inter Milan win the 2026-27 UEFA Champions League Championship?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0195,
+      "favouritePrice": 0.9805,
+      "endDateIso": "2027-06-20T03:59:00.000Z",
+      "volumeUsd": 1156035,
+      "liquidityUsd": 158766
+    },
+    {
+      "marketId": "3215010",
+      "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0105,
+      "favouritePrice": 0.9895,
+      "endDateIso": "2027-01-28T04:59:00.000Z",
+      "volumeUsd": 1092708,
+      "liquidityUsd": 147421
+    },
+    {
+      "marketId": "4867452",
+      "question": "Next US-Iran senior diplomatic meeting by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.095,
+      "favouritePrice": 0.905,
+      "endDateIso": "2026-12-31T23:59:00.000Z",
+      "volumeUsd": 1041347,
+      "liquidityUsd": 40618
+    },
+    {
+      "marketId": "2307824",
+      "question": "Will Anthropic's valuation hit (HIGH) $4.0T by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.012,
+      "favouritePrice": 0.988,
+      "endDateIso": "2027-01-05T04:59:00.000Z",
+      "volumeUsd": 1036549,
+      "liquidityUsd": 64678
+    },
+    {
+      "marketId": "5087228",
+      "question": "US-Iran Hormuz Agreement by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.055,
+      "favouritePrice": 0.945,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 1011434,
+      "liquidityUsd": 44866
+    },
+    {
+      "marketId": "1170144",
+      "question": "Will the US officially declare war on Iran by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 994310,
+      "liquidityUsd": 109730
+    },
+    {
+      "marketId": "2772175",
+      "question": "Will Como win the 2026-27 UEFA Champions League Championship?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0165,
+      "favouritePrice": 0.9835,
+      "endDateIso": "2027-06-20T03:59:00.000Z",
+      "volumeUsd": 981480,
+      "liquidityUsd": 218162
+    },
+    {
+      "marketId": "2822017",
+      "question": "Putin out as President of Russia by June 30, 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.085,
+      "favouritePrice": 0.915,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 977965,
+      "liquidityUsd": 125558
+    },
+    {
+      "marketId": "608368",
+      "question": "Will OpenAI not IPO by December 31, 2026?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 972040,
+      "liquidityUsd": 14523
+    },
+    {
+      "marketId": "701726",
+      "question": "Will Hyperliquid reach $100 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.085,
+      "favouritePrice": 0.915,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 901118,
+      "liquidityUsd": 49996
+    },
+    {
+      "marketId": "2772171",
+      "question": "Will Liverpool win the 2026-27 UEFA Champions League Championship?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0455,
+      "favouritePrice": 0.9545,
+      "endDateIso": "2027-06-20T03:59:00.000Z",
+      "volumeUsd": 897255,
+      "liquidityUsd": 175092
+    },
+    {
+      "marketId": "1194695",
+      "question": "Will Russia invade another country in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0145,
+      "favouritePrice": 0.9855,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 855267,
+      "liquidityUsd": 89715
+    },
+    {
+      "marketId": "2431413",
+      "question": "Will Anthropic have the best AI model at the end of December 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.095,
+      "favouritePrice": 0.905,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 815487,
+      "liquidityUsd": 43522
+    },
+    {
+      "marketId": "678686",
+      "question": "Will 2026 be the hottest year on record?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0485,
+      "favouritePrice": 0.9515,
+      "endDateIso": "2027-03-02T04:59:00.000Z",
+      "volumeUsd": 810977,
+      "liquidityUsd": 19751
+    },
+    {
+      "marketId": "1450214",
+      "question": "Trump declares election interference national emergency by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.022,
+      "favouritePrice": 0.978,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 806019,
+      "liquidityUsd": 52605
+    },
+    {
+      "marketId": "3215014",
+      "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0115,
+      "favouritePrice": 0.9885,
+      "endDateIso": "2027-01-28T04:59:00.000Z",
+      "volumeUsd": 764635,
+      "liquidityUsd": 141435
+    },
+    {
+      "marketId": "2771491",
+      "question": "Will Atlético Madrid win the 2026-27 LALIGA Championship?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0305,
+      "favouritePrice": 0.9695,
+      "endDateIso": "2027-06-15T03:59:00.000Z",
+      "volumeUsd": 732939,
+      "liquidityUsd": 167425
+    },
+    {
+      "marketId": "4418550",
+      "question": "AI lab announces P vs NP solution in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.066,
+      "favouritePrice": 0.934,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 722125,
+      "liquidityUsd": 83670
+    },
+    {
+      "marketId": "677273",
+      "question": "Israel and Syria normalize relations by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.021,
+      "favouritePrice": 0.979,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 708680,
+      "liquidityUsd": 39267
+    },
+    {
+      "marketId": "3091051",
+      "question": "China x Philippines military clash before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.055,
+      "favouritePrice": 0.945,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 693961,
+      "liquidityUsd": 22439
+    },
+    {
+      "marketId": "2243499",
+      "question": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
+      "underdogSide": "No",
+      "underdogPrice": 0.045,
+      "favouritePrice": 0.955,
+      "endDateIso": "2027-01-01T00:00:00.000Z",
+      "volumeUsd": 686276,
+      "liquidityUsd": 135832
+    },
+    {
+      "marketId": "802374",
+      "question": "Pedro Sánchez out as PM of Spain by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.075,
+      "favouritePrice": 0.925,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 665761,
+      "liquidityUsd": 28269
+    },
+    {
+      "marketId": "1393317",
+      "question": "Predict.fun FDV above $100M one day after launch?",
+      "underdogSide": "No",
+      "underdogPrice": 0.041,
+      "favouritePrice": 0.959,
+      "endDateIso": "2028-01-01T05:00:00.000Z",
+      "volumeUsd": 664731,
+      "liquidityUsd": 31365
+    },
+    {
+      "marketId": "2757900",
+      "question": "Will Ilija Srdanović be the next prime minister of Serbia?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.045,
+      "favouritePrice": 0.955,
+      "endDateIso": "2028-07-01T03:59:00.000Z",
+      "volumeUsd": 656137,
+      "liquidityUsd": 29125
+    },
+    {
+      "marketId": "666659",
+      "question": "Will Pete Hegseth leave the Trump administration before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.075,
+      "favouritePrice": 0.925,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 618786,
+      "liquidityUsd": 87404
+    },
+    {
+      "marketId": "665484",
+      "question": "Israel x Turkey military clash before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0225,
+      "favouritePrice": 0.9775,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 618596,
+      "liquidityUsd": 21449
+    },
+    {
+      "marketId": "1168141",
+      "question": "Will the upper bound of the target federal funds rate be 4.25% at the end of 2026?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0715,
+      "favouritePrice": 0.9285,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 614059,
+      "liquidityUsd": 9114
+    },
+    {
+      "marketId": "2363842",
+      "question": "Will Donald Trump be TIME Person of the Year 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0605,
+      "favouritePrice": 0.9395,
+      "endDateIso": "2026-12-31T00:00:00.000Z",
+      "volumeUsd": 604106,
+      "liquidityUsd": 91232
+    },
+    {
+      "marketId": "2467356",
+      "question": "Will Ethereum reach $3,000 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0155,
+      "favouritePrice": 0.9845,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 593701,
+      "liquidityUsd": 86521
+    },
+    {
+      "marketId": "2363828",
+      "question": "Will Benjamin Netanyahu be TIME Person of the Year 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0625,
+      "favouritePrice": 0.9375,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 587694,
+      "liquidityUsd": 57154
+    },
+    {
+      "marketId": "691547",
+      "question": "Kraken IPO by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.015,
+      "favouritePrice": 0.985,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 584805,
+      "liquidityUsd": 13791
+    },
+    {
+      "marketId": "2749367",
+      "question": "Will Russia invade a NATO country by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0155,
+      "favouritePrice": 0.9845,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 580346,
+      "liquidityUsd": 85213
+    },
+    {
+      "marketId": "6831497",
+      "question": "US x Iran Effective Ceasefire by December 31?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0225,
+      "favouritePrice": 0.9775,
+      "endDateIso": "2026-12-31T20:29:00.000Z",
+      "volumeUsd": 579626,
+      "liquidityUsd": 75241
+    },
+    {
+      "marketId": "677394",
+      "question": "Modi out by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0115,
+      "favouritePrice": 0.9885,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 533820,
+      "liquidityUsd": 74718
+    },
+    {
+      "marketId": "2382819",
+      "question": "Will China blockade Taiwan by December 31, 2026??",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.013,
+      "favouritePrice": 0.987,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 526716,
+      "liquidityUsd": 48564
+    },
+    {
+      "marketId": "995702",
+      "question": "Will Bad Bunny be the top artist for 2026?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0165,
+      "favouritePrice": 0.9835,
+      "endDateIso": "2027-02-01T04:59:00.000Z",
+      "volumeUsd": 508732,
+      "liquidityUsd": 10902
+    },
+    {
+      "marketId": "665474",
+      "question": "Will Saudi Arabia join the Abraham Accords before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0135,
+      "favouritePrice": 0.9865,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 491669,
+      "liquidityUsd": 41014
+    },
+    {
+      "marketId": "2849424",
+      "question": "Will Strait of Hormuz traffic not return to normal in 2026?",
+      "underdogSide": "No",
+      "underdogPrice": 0.024,
+      "favouritePrice": 0.976,
+      "endDateIso": "2027-02-01T04:59:00.000Z",
+      "volumeUsd": 486792,
+      "liquidityUsd": 51718
+    },
+    {
+      "marketId": "5238391",
+      "question": "Saudi-Houthi ceasefire agreement announced by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.08,
+      "favouritePrice": 0.92,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 459739,
+      "liquidityUsd": 9744
+    },
+    {
+      "marketId": "666593",
+      "question": "Will Trump meet with Kim Jong Un in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.019,
+      "favouritePrice": 0.981,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 453721,
+      "liquidityUsd": 44148
+    },
+    {
+      "marketId": "653788",
+      "question": "OpenAI announces it has achieved AGI before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0285,
+      "favouritePrice": 0.9715,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 435194,
+      "liquidityUsd": 28345
+    },
+    {
+      "marketId": "2431414",
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0225,
+      "favouritePrice": 0.9775,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 432617,
+      "liquidityUsd": 44956
+    },
+    {
+      "marketId": "1709755",
+      "question": "Will Mohammed bin Salman cease to be the de facto leader of Saudi Arabia by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0175,
+      "favouritePrice": 0.9825,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 422835,
+      "liquidityUsd": 60290
+    },
+    {
+      "marketId": "2663603",
+      "question": "Will any Uranium Enrichment % Cap (1+ Year) be in a US-Iran deal in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0225,
+      "favouritePrice": 0.9775,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 421752,
+      "liquidityUsd": 58752
+    },
+    {
+      "marketId": "2299960",
+      "question": "Will Anthropic's valuation hit (LOW) $800B by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.082,
+      "favouritePrice": 0.918,
+      "endDateIso": "2027-01-05T04:59:00.000Z",
+      "volumeUsd": 410354,
+      "liquidityUsd": 39320
+    },
+    {
+      "marketId": "6723101",
+      "question": "Marco Rubio out as Secretary of State by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0505,
+      "favouritePrice": 0.9495,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 385322,
+      "liquidityUsd": 65804
+    },
+    {
+      "marketId": "2668005",
+      "question": "Will Iran Reconstruction Funding be in a US-Iran deal in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0255,
+      "favouritePrice": 0.9745,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 383759,
+      "liquidityUsd": 43637
+    },
+    {
+      "marketId": "3344896",
+      "question": "Will Grand Theft Auto VI win Game of the Year at the 2026 Game Awards?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0505,
+      "favouritePrice": 0.9495,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 382650,
+      "liquidityUsd": 63623
+    },
+    {
+      "marketId": "6994508",
+      "question": "Will Jensen Huang publicly testify before Congress by December 31, 2026?",
+      "underdogSide": "No",
+      "underdogPrice": 0.04,
+      "favouritePrice": 0.96,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 382179,
+      "liquidityUsd": 100989
+    },
+    {
+      "marketId": "2647846",
+      "question": "UNSC Resolution Endorsing Final U.S.-Iran Deal by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.015,
+      "favouritePrice": 0.985,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 379311,
+      "liquidityUsd": 49085
+    },
+    {
+      "marketId": "622738",
+      "question": "Will Hyperliquid perform an airdrop by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.016,
+      "favouritePrice": 0.984,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 377015,
+      "liquidityUsd": 24897
+    },
+    {
+      "marketId": "6907990",
+      "question": "US announces end of Iranian blockade by December 15, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0215,
+      "favouritePrice": 0.9785,
+      "endDateIso": "2026-12-16T04:59:00.000Z",
+      "volumeUsd": 371648,
+      "liquidityUsd": 91964
+    },
+    {
+      "marketId": "3090816",
+      "question": "Will CMI declare a Millennium Prize Problem solved by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.015,
+      "favouritePrice": 0.985,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 364434,
+      "liquidityUsd": 45053
+    },
+    {
+      "marketId": "4170753",
+      "question": "Will the Fed Hike–Pause–Pause in the next three decisions (Sep–Oct–Dec)?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0145,
+      "favouritePrice": 0.9855,
+      "endDateIso": "2026-12-09T23:59:00.000Z",
+      "volumeUsd": 363619,
+      "liquidityUsd": 87608
+    },
+    {
+      "marketId": "2241741",
+      "question": "Will inflation reach more than 4.5% in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.04,
+      "favouritePrice": 0.96,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 340268,
+      "liquidityUsd": 42448
+    },
+    {
+      "marketId": "4170752",
+      "question": "Will the Fed Hike–Pause–Hike in the next three decisions (Sep–Oct–Dec)?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0215,
+      "favouritePrice": 0.9785,
+      "endDateIso": "2026-12-09T23:59:00.000Z",
+      "volumeUsd": 339950,
+      "liquidityUsd": 40695
+    },
+    {
+      "marketId": "4743423",
+      "question": "Will Saudi airspace be closed by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0195,
+      "favouritePrice": 0.9805,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 339717,
+      "liquidityUsd": 19928
+    },
+    {
+      "marketId": "7492178",
+      "question": "Kim Jong Un visits China by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0465,
+      "favouritePrice": 0.9535,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 338540,
+      "liquidityUsd": 27992
+    },
+    {
+      "marketId": "1503873",
+      "question": "Edi Rama out as Albania PM in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0865,
+      "favouritePrice": 0.9135,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 338118,
+      "liquidityUsd": 30098
+    },
+    {
+      "marketId": "666660",
+      "question": "Will Marco Rubio leave the Trump administration before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0455,
+      "favouritePrice": 0.9545,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 331760,
+      "liquidityUsd": 111718
+    },
+    {
+      "marketId": "2243498",
+      "question": "Will Gukesh Dommaraju win the 2026 World Chess Championship?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0425,
+      "favouritePrice": 0.9575,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 327472,
+      "liquidityUsd": 120747
+    },
+    {
+      "marketId": "665243",
+      "question": "NATO article 5 before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0225,
+      "favouritePrice": 0.9775,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 323486,
+      "liquidityUsd": 46280
+    },
+    {
+      "marketId": "2232194",
+      "question": "Will Russia enter Kramatorsk by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.039,
+      "favouritePrice": 0.961,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 322823,
+      "liquidityUsd": 11919
+    },
+    {
+      "marketId": "2657590",
+      "question": "Will 2 Fed rate hikes happen in 2026?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0715,
+      "favouritePrice": 0.9285,
+      "endDateIso": "2026-12-31T23:59:00.000Z",
+      "volumeUsd": 321454,
+      "liquidityUsd": 54994
+    },
+    {
+      "marketId": "2749311",
+      "question": "Foreign intervention in Gaza by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.049,
+      "favouritePrice": 0.951,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 319090,
+      "liquidityUsd": 22980
+    },
+    {
+      "marketId": "4418522",
+      "question": "No AI lab announces a solution by Dec 31, 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0665,
+      "favouritePrice": 0.9335,
+      "endDateIso": "2028-01-01T04:59:00.000Z",
+      "volumeUsd": 312534,
+      "liquidityUsd": 75974
+    },
+    {
+      "marketId": "6438436",
+      "question": "US imports Russian diesel by January 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.075,
+      "favouritePrice": 0.925,
+      "endDateIso": "2027-02-01T04:59:00.000Z",
+      "volumeUsd": 308882,
+      "liquidityUsd": 17826
+    },
+    {
+      "marketId": "6254930",
+      "question": "Netanyahu out by June 30, 2027?",
+      "underdogSide": "No",
+      "underdogPrice": 0.061,
+      "favouritePrice": 0.939,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 301912,
+      "liquidityUsd": 77884
+    },
+    {
+      "marketId": "5926149",
+      "question": "US imports Russian diesel by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.045,
+      "favouritePrice": 0.955,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 290004,
+      "liquidityUsd": 25202
+    },
+    {
+      "marketId": "676778",
+      "question": "Stripe IPO before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0135,
+      "favouritePrice": 0.9865,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 277651,
+      "liquidityUsd": 9077
+    },
+    {
+      "marketId": "677147",
+      "question": "Fed emergency rate cut before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0135,
+      "favouritePrice": 0.9865,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 272795,
+      "liquidityUsd": 27133
+    },
+    {
+      "marketId": "6947944",
+      "question": "Russia x Ukraine energy ceasefire agreement by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.095,
+      "favouritePrice": 0.905,
+      "endDateIso": "2026-12-31T21:59:00.000Z",
+      "volumeUsd": 268150,
+      "liquidityUsd": 81863
+    },
+    {
+      "marketId": "666665",
+      "question": "Will Howard Lutnick leave the Trump administration before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.09,
+      "favouritePrice": 0.91,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 259547,
+      "liquidityUsd": 33488
+    },
+    {
+      "marketId": "2116864",
+      "question": "Will Anthony Fauci be arrested before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0155,
+      "favouritePrice": 0.9845,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 248991,
+      "liquidityUsd": 16408
+    },
+    {
+      "marketId": "2000379",
+      "question": "Will Avengers: Doomsday have the best domestic opening week in 2026?",
+      "underdogSide": "No",
+      "underdogPrice": 0.095,
+      "favouritePrice": 0.905,
+      "endDateIso": "2027-02-01T04:59:00.000Z",
+      "volumeUsd": 246272,
+      "liquidityUsd": 10501
+    },
+    {
+      "marketId": "690675",
+      "question": "Will Arc launch a token by December 31 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0105,
+      "favouritePrice": 0.9895,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 241014,
+      "liquidityUsd": 22983
+    },
+    {
+      "marketId": "6977084",
+      "question": "Will Jensen Huang be arrested by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0195,
+      "favouritePrice": 0.9805,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 237314,
+      "liquidityUsd": 33502
+    },
+    {
+      "marketId": "6317343",
+      "question": "Will Trump meet with Flávio Bolsonaro in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.06,
+      "favouritePrice": 0.94,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 236599,
+      "liquidityUsd": 16236
+    },
+    {
+      "marketId": "4412323",
+      "question": "AI labs announce 2 Millennium solutions in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.067,
+      "favouritePrice": 0.933,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 226982,
+      "liquidityUsd": 62617
+    },
+    {
+      "marketId": "6992277",
+      "question": "Will Trump pardon Jensen Huang before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0375,
+      "favouritePrice": 0.9625,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 222723,
+      "liquidityUsd": 56900
+    },
+    {
+      "marketId": "701573",
+      "question": "Will Solana reach $160 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0125,
+      "favouritePrice": 0.9875,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 218969,
+      "liquidityUsd": 52552
+    },
+    {
+      "marketId": "676937",
+      "question": "Will Elon Musk be richest person on December 31?",
+      "underdogSide": "No",
+      "underdogPrice": 0.019,
+      "favouritePrice": 0.981,
+      "endDateIso": "2027-01-03T04:59:00.000Z",
+      "volumeUsd": 213317,
+      "liquidityUsd": 25782
+    },
+    {
+      "marketId": "920405",
+      "question": "Variational FDV above $3B one day after launch?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.041,
+      "favouritePrice": 0.959,
+      "endDateIso": "2028-01-01T05:00:00.000Z",
+      "volumeUsd": 208523,
+      "liquidityUsd": 30317
+    },
+    {
+      "marketId": "3860600",
+      "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0255,
+      "favouritePrice": 0.9745,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 205990,
+      "liquidityUsd": 13643
+    },
+    {
+      "marketId": "1114327",
+      "question": "Delcy Rodríguez out as leader of Venezuela by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.033,
+      "favouritePrice": 0.967,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 204760,
+      "liquidityUsd": 37536
+    },
+    {
+      "marketId": "1345231",
+      "question": "Will OpenAI’s market cap be between $750B and $1T at market close on IPO day by December 31, 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.047,
+      "favouritePrice": 0.953,
+      "endDateIso": "2028-01-01T04:59:00.000Z",
+      "volumeUsd": 204329,
+      "liquidityUsd": 25608
+    },
+    {
+      "marketId": "690202",
+      "question": "Will the Fed’s upper bound reach 4.25% or higher before 2027?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0215,
+      "favouritePrice": 0.9785,
+      "endDateIso": "2026-12-31T00:00:00.000Z",
+      "volumeUsd": 202803,
+      "liquidityUsd": 27278
+    },
+    {
+      "marketId": "1115677",
+      "question": "Jerome Powell out from Fed Board by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0215,
+      "favouritePrice": 0.9785,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 200784,
+      "liquidityUsd": 9211
+    },
+    {
+      "marketId": "2698827",
+      "question": "Will Discord not IPO by December 31, 2027?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0595,
+      "favouritePrice": 0.9405,
+      "endDateIso": "2028-01-01T04:59:00.000Z",
+      "volumeUsd": 197283,
+      "liquidityUsd": 23700
+    },
+    {
+      "marketId": "687670",
+      "question": "Will Trump pardon Sam Bankman-Fried before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0195,
+      "favouritePrice": 0.9805,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 185408,
+      "liquidityUsd": 21646
+    },
+    {
+      "marketId": "2116541",
+      "question": "Will Chris Hipkins be the next Prime Minister of New Zealand after the 2026 elections?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0355,
+      "favouritePrice": 0.9645,
+      "endDateIso": "2028-01-01T04:59:00.000Z",
+      "volumeUsd": 183863,
+      "liquidityUsd": 29938
+    },
+    {
+      "marketId": "2000377",
+      "question": "Will Spider-Man: Brand New Day have the best domestic opening week in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.09,
+      "favouritePrice": 0.91,
+      "endDateIso": "2027-02-01T04:59:00.000Z",
+      "volumeUsd": 183796,
+      "liquidityUsd": 16129
+    },
+    {
+      "marketId": "3192167",
+      "question": "Will exactly 1 Israeli legislative election occur before a government is formed?",
+      "underdogSide": "No",
+      "underdogPrice": 0.07,
+      "favouritePrice": 0.93,
+      "endDateIso": "2028-01-01T04:59:00.000Z",
+      "volumeUsd": 178009,
+      "liquidityUsd": 9992
+    },
+    {
+      "marketId": "666661",
+      "question": "Will Scott Bessent leave the Trump administration before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0365,
+      "favouritePrice": 0.9635,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 177496,
+      "liquidityUsd": 24255
+    },
+    {
+      "marketId": "2317002",
+      "question": "Will OpenAI's IPO valuation be between $1.75T and $2.0T?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0555,
+      "favouritePrice": 0.9445,
+      "endDateIso": "2028-01-01T04:59:00.000Z",
+      "volumeUsd": 174784,
+      "liquidityUsd": 10416
+    },
+    {
+      "marketId": "1747730",
+      "question": "Will Caleb Williams win the 2026 NFL MVP?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0215,
+      "favouritePrice": 0.9785,
+      "endDateIso": "2027-03-01T04:59:00.000Z",
+      "volumeUsd": 173151,
+      "liquidityUsd": 24421
+    },
+    {
+      "marketId": "2317001",
+      "question": "Will OpenAI's IPO valuation be between $1.5T and $1.75T?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.069,
+      "favouritePrice": 0.931,
+      "endDateIso": "2028-01-01T04:59:00.000Z",
+      "volumeUsd": 168260,
+      "liquidityUsd": 15918
+    },
+    {
+      "marketId": "2979837",
+      "question": "Andrew Tate released from custody by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0175,
+      "favouritePrice": 0.9825,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 168205,
+      "liquidityUsd": 17772
+    },
+    {
+      "marketId": "2965155",
+      "question": "Will Donald Trump be the #1 searched person on Google this year?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.014,
+      "favouritePrice": 0.986,
+      "endDateIso": "2027-04-01T03:59:00.000Z",
+      "volumeUsd": 166915,
+      "liquidityUsd": 20297
+    },
+    {
+      "marketId": "6684992",
+      "question": "Will FUT Win the PGL Major Singapore 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0445,
+      "favouritePrice": 0.9555,
+      "endDateIso": "2026-12-15T04:59:00.000Z",
+      "volumeUsd": 161609,
+      "liquidityUsd": 42896
+    },
+    {
+      "marketId": "6072056",
+      "question": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.054,
+      "favouritePrice": 0.946,
+      "endDateIso": "2027-01-05T04:59:00.000Z",
+      "volumeUsd": 160794,
+      "liquidityUsd": 83579
+    },
+    {
+      "marketId": "6684989",
+      "question": "Will Falcons Win the PGL Major Singapore 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.095,
+      "favouritePrice": 0.905,
+      "endDateIso": "2026-12-15T04:59:00.000Z",
+      "volumeUsd": 160770,
+      "liquidityUsd": 49244
+    },
+    {
+      "marketId": "7106626",
+      "question": "Will Jensen Huang be TIME Person of the Year 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0465,
+      "favouritePrice": 0.9535,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 156165,
+      "liquidityUsd": 72968
+    },
+    {
+      "marketId": "7468164",
+      "question": "Will the RSA-2048 challenge number be factored by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.013,
+      "favouritePrice": 0.987,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 154508,
+      "liquidityUsd": 128656
+    },
+    {
+      "marketId": "6684994",
+      "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0475,
+      "favouritePrice": 0.9525,
+      "endDateIso": "2026-12-15T04:59:00.000Z",
+      "volumeUsd": 153382,
+      "liquidityUsd": 41509
+    },
+    {
+      "marketId": "2467463",
+      "question": "Will Solana reach $140 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.02,
+      "favouritePrice": 0.98,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 145084,
+      "liquidityUsd": 49175
+    },
+    {
+      "marketId": "4393420",
+      "question": "Will the Bank of Canada make no change to the target for the overnight rate at the December interest rate announcement?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.095,
+      "favouritePrice": 0.905,
+      "endDateIso": "2026-12-09T00:00:00.000Z",
+      "volumeUsd": 144529,
+      "liquidityUsd": 61004
+    },
+    {
+      "marketId": "4418521",
+      "question": "AI lab announces Yang-Mills solution next?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.1,
+      "favouritePrice": 0.9,
+      "endDateIso": "2028-01-01T04:59:00.000Z",
+      "volumeUsd": 142146,
+      "liquidityUsd": 10326
+    },
+    {
+      "marketId": "7468165",
+      "question": "Will the RSA-2048 challenge number be factored by March 31, 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0505,
+      "favouritePrice": 0.9495,
+      "endDateIso": "2027-04-01T03:59:00.000Z",
+      "volumeUsd": 140239,
+      "liquidityUsd": 242585
+    },
+    {
+      "marketId": "4393418",
+      "question": "Will the Bank of Canada increase the target for the overnight rate by 25 bps at the December interest rate announcement?",
+      "underdogSide": "No",
+      "underdogPrice": 0.095,
+      "favouritePrice": 0.905,
+      "endDateIso": "2026-12-09T00:00:00.000Z",
+      "volumeUsd": 139406,
+      "liquidityUsd": 47083
+    },
+    {
+      "marketId": "6019021",
+      "question": "Predict.fun FDV above $3B one day after launch?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.074,
+      "favouritePrice": 0.926,
+      "endDateIso": "2028-01-01T05:00:00.000Z",
+      "volumeUsd": 138531,
+      "liquidityUsd": 45235
+    },
+    {
+      "marketId": "7468877",
+      "question": "Will Bitcoin reach $70,000 November 30-December 6?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.014,
+      "favouritePrice": 0.986,
+      "endDateIso": "2026-12-07T05:00:00.000Z",
+      "volumeUsd": 137264,
+      "liquidityUsd": 80011
+    },
+    {
+      "marketId": "3222416",
+      "question": "Will Gold (GC) dip to (LOW) $3,000 by end of December?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0415,
+      "favouritePrice": 0.9585,
+      "endDateIso": "2026-12-31T00:00:00.000Z",
+      "volumeUsd": 136538,
+      "liquidityUsd": 26956
+    },
+    {
+      "marketId": "3862800",
+      "question": "Will Russia capture Dobropillia by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.052,
+      "favouritePrice": 0.948,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 125052,
+      "liquidityUsd": 12271
+    },
+    {
+      "marketId": "7404199",
+      "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
+      "underdogSide": "No",
+      "underdogPrice": 0.066,
+      "favouritePrice": 0.934,
+      "endDateIso": "2028-01-01T04:59:00.000Z",
+      "volumeUsd": 124390,
+      "liquidityUsd": 84144
+    },
+    {
+      "marketId": "7299414",
+      "question": "Will a GPU compute futures contract trade on a US exchange by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0145,
+      "favouritePrice": 0.9855,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 124327,
+      "liquidityUsd": 111996
+    },
+    {
+      "marketId": "1349170",
+      "question": "Will St. Louis City SC win the 2026 MLS Cup?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0325,
+      "favouritePrice": 0.9675,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 119568,
+      "liquidityUsd": 40466
+    },
+    {
+      "marketId": "1861376",
+      "question": "Variational FDV above $100M one day after launch?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0115,
+      "favouritePrice": 0.9885,
+      "endDateIso": "2028-01-01T05:00:00.000Z",
+      "volumeUsd": 119470,
+      "liquidityUsd": 38542
+    },
+    {
+      "marketId": "4890803",
+      "question": "Will the 10-year Treasury yield hit 5.4% before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.085,
+      "favouritePrice": 0.915,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 117926,
+      "liquidityUsd": 17647
+    },
+    {
+      "marketId": "2520295",
+      "question": "Will the Montreal Canadiens be named the 2026-27 NHL Stanley Cup Champion?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0555,
+      "favouritePrice": 0.9445,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 114748,
+      "liquidityUsd": 81950
+    },
+    {
+      "marketId": "7350103",
+      "question": "Will the price of Bitcoin be above $58,000 on December 2?",
+      "underdogSide": "No",
+      "underdogPrice": 0.065,
+      "favouritePrice": 0.935,
+      "endDateIso": "2026-12-02T17:00:00.000Z",
+      "volumeUsd": 114064,
+      "liquidityUsd": 54727
+    },
+    {
+      "marketId": "6684995",
+      "question": "Will G2 Win the PGL Major Singapore 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0205,
+      "favouritePrice": 0.9795,
+      "endDateIso": "2026-12-15T04:59:00.000Z",
+      "volumeUsd": 112010,
+      "liquidityUsd": 23430
+    },
+    {
+      "marketId": "6343893",
+      "question": "Putin out as President of Russia by March 31, 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.055,
+      "favouritePrice": 0.945,
+      "endDateIso": "2027-04-01T03:59:00.000Z",
+      "volumeUsd": 111387,
+      "liquidityUsd": 101082
+    },
+    {
+      "marketId": "1125395",
+      "question": "Will S&P 500 (SPX) hit $5,200 (LOW) in December?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0235,
+      "favouritePrice": 0.9765,
+      "endDateIso": "2026-12-31T21:00:00.000Z",
+      "volumeUsd": 108441,
+      "liquidityUsd": 23125
+    },
+    {
+      "marketId": "2467468",
+      "question": "Will Solana dip to $30 by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.035,
+      "favouritePrice": 0.965,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 108313,
+      "liquidityUsd": 53088
+    },
+    {
+      "marketId": "1125393",
+      "question": "Will S&P 500 (SPX) hit $6,200 (LOW) in December?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.087,
+      "favouritePrice": 0.913,
+      "endDateIso": "2026-12-31T21:00:00.000Z",
+      "volumeUsd": 107368,
+      "liquidityUsd": 13962
+    },
+    {
+      "marketId": "7328313",
+      "question": "Will an open-source model be ranked #1 on Arena by March 31, 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.065,
+      "favouritePrice": 0.935,
+      "endDateIso": "2027-04-01T03:59:00.000Z",
+      "volumeUsd": 106231,
+      "liquidityUsd": 176344
+    },
+    {
+      "marketId": "2757910",
+      "question": "Will Miloš Pavlović (former dean of FDU) be the next Prime Minister of Serbia?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0405,
+      "favouritePrice": 0.9595,
+      "endDateIso": "2028-07-01T03:59:00.000Z",
+      "volumeUsd": 105751,
+      "liquidityUsd": 14651
+    },
+    {
+      "marketId": "1795911",
+      "question": "Will Trump visit Greenland by December 31?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.029,
+      "favouritePrice": 0.971,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 103881,
+      "liquidityUsd": 3146
+    },
+    {
+      "marketId": "2363001",
+      "question": "Will Papertrade launch a token by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0245,
+      "favouritePrice": 0.9755,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 102917,
+      "liquidityUsd": 21076
+    },
+    {
+      "marketId": "1601453",
+      "question": "Metamask FDV above $300M one day after launch?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.028,
+      "favouritePrice": 0.972,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 102238,
+      "liquidityUsd": 25405
+    },
+    {
+      "marketId": "1125396",
+      "question": "Will S&P 500 (SPX) hit $4,500 (LOW) in December?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.021,
+      "favouritePrice": 0.979,
+      "endDateIso": "2026-12-31T21:00:00.000Z",
+      "volumeUsd": 100005,
+      "liquidityUsd": 20557
+    },
+    {
+      "marketId": "5151637",
+      "question": "Will no next Israeli Minister of Defense be appointed by February 28, 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0915,
+      "favouritePrice": 0.9085,
+      "endDateIso": "2027-03-01T04:59:00.000Z",
+      "volumeUsd": 98822,
+      "liquidityUsd": 35970
+    },
+    {
+      "marketId": "6684988",
+      "question": "Will Aurora Win the PGL Major Singapore 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0205,
+      "favouritePrice": 0.9795,
+      "endDateIso": "2026-12-15T04:59:00.000Z",
+      "volumeUsd": 97781,
+      "liquidityUsd": 32807
+    },
+    {
+      "marketId": "7350099",
+      "question": "Will the price of Bitcoin be above $56,000 on December 2?",
+      "underdogSide": "No",
+      "underdogPrice": 0.01,
+      "favouritePrice": 0.99,
+      "endDateIso": "2026-12-02T17:00:00.000Z",
+      "volumeUsd": 97633,
+      "liquidityUsd": 56382
+    },
+    {
+      "marketId": "2100453",
+      "question": "Metamask FDV above $100M one day after launch?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.028,
+      "favouritePrice": 0.972,
+      "endDateIso": "2027-01-01T05:00:00.000Z",
+      "volumeUsd": 93028,
+      "liquidityUsd": 45306
+    },
+    {
+      "marketId": "6684991",
+      "question": "Will Legacy Win the PGL Major Singapore 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0105,
+      "favouritePrice": 0.9895,
+      "endDateIso": "2026-12-15T04:59:00.000Z",
+      "volumeUsd": 91152,
+      "liquidityUsd": 27451
+    },
+    {
+      "marketId": "4339019",
+      "question": "Trump renames New Mexico to New America by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0135,
+      "favouritePrice": 0.9865,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 90870,
+      "liquidityUsd": 5528
+    },
+    {
+      "marketId": "3145036",
+      "question": "Will La Bola Negra win Best Picture at the 99th Academy Awards?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.065,
+      "favouritePrice": 0.935,
+      "endDateIso": "2027-03-14T23:59:00.000Z",
+      "volumeUsd": 90698,
+      "liquidityUsd": 41730
+    },
+    {
+      "marketId": "3553880",
+      "question": "Will Donald Trump attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.018,
+      "favouritePrice": 0.982,
+      "endDateIso": "2026-12-31T23:59:00.000Z",
+      "volumeUsd": 90064,
+      "liquidityUsd": 15864
+    },
+    {
+      "marketId": "2757907",
+      "question": "Will Vesna Spasojević Brkić be the next Prime Minister of Serbia?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0245,
+      "favouritePrice": 0.9755,
+      "endDateIso": "2028-07-01T03:59:00.000Z",
+      "volumeUsd": 86927,
+      "liquidityUsd": 9857
+    },
+    {
+      "marketId": "6994511",
+      "question": "Will Jensen Huang publicly testify before Congress by March 31, 2027?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0245,
+      "favouritePrice": 0.9755,
+      "endDateIso": "2027-04-01T03:59:00.000Z",
+      "volumeUsd": 86317,
+      "liquidityUsd": 60518
+    },
+    {
+      "marketId": "666596",
+      "question": "Will Trump meet with Mohammed bin Salman in 2026?",
+      "underdogSide": "No",
+      "underdogPrice": 0.055,
+      "favouritePrice": 0.945,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 84264,
+      "liquidityUsd": 35844
+    },
+    {
+      "marketId": "4178729",
+      "question": "Will the 30-year Treasury yield hit 5.70% before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.08,
+      "favouritePrice": 0.92,
+      "endDateIso": "2026-12-31T00:00:00.000Z",
+      "volumeUsd": 83990,
+      "liquidityUsd": 4380
+    },
+    {
+      "marketId": "2363843",
+      "question": "Will Pope Leo XIV be TIME Person of the Year 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.045,
+      "favouritePrice": 0.955,
+      "endDateIso": "2026-12-31T00:00:00.000Z",
+      "volumeUsd": 83026,
+      "liquidityUsd": 31189
+    },
+    {
+      "marketId": "666818",
+      "question": "U.S. agrees to a new trade deal with \"India\" before 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0495,
+      "favouritePrice": 0.9505,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 81881,
+      "liquidityUsd": 22028
+    },
+    {
+      "marketId": "1571987",
+      "question": "Will Predict.fun launch a token by June 30, 2027?",
+      "underdogSide": "No",
+      "underdogPrice": 0.085,
+      "favouritePrice": 0.915,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 81571,
+      "liquidityUsd": 15456
+    },
+    {
+      "marketId": "6299701",
+      "question": "Next Israeli government formed by June 30, 2027?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0595,
+      "favouritePrice": 0.9405,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 80878,
+      "liquidityUsd": 68241
+    },
+    {
+      "marketId": "2757905",
+      "question": "Will Ivanka Popović be the next Prime Minister of Serbia?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0485,
+      "favouritePrice": 0.9515,
+      "endDateIso": "2028-07-01T03:59:00.000Z",
+      "volumeUsd": 80869,
+      "liquidityUsd": 16300
+    },
+    {
+      "marketId": "5151872",
+      "question": "Sweden snap election called in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.025,
+      "favouritePrice": 0.975,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 79456,
+      "liquidityUsd": 28747
+    },
+    {
+      "marketId": "1125394",
+      "question": "Will S&P 500 (SPX) hit $5,800 (LOW) in December?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0535,
+      "favouritePrice": 0.9465,
+      "endDateIso": "2026-12-31T21:00:00.000Z",
+      "volumeUsd": 79260,
+      "liquidityUsd": 18255
+    },
+    {
+      "marketId": "6322990",
+      "question": "Will the Fed decrease interest rates by 25 bps after the March 2027 meeting?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0415,
+      "favouritePrice": 0.9585,
+      "endDateIso": "2027-03-18T03:59:00.000Z",
+      "volumeUsd": 78603,
+      "liquidityUsd": 84482
+    },
+    {
+      "marketId": "6994514",
+      "question": "Will Jensen Huang publicly testify before Congress by June 30, 2027?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0205,
+      "favouritePrice": 0.9795,
+      "endDateIso": "2027-07-01T03:59:00.000Z",
+      "volumeUsd": 77049,
+      "liquidityUsd": 55055
+    },
+    {
+      "marketId": "2363832",
+      "question": "Will Dario Amodei be TIME Person of the Year 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0465,
+      "favouritePrice": 0.9535,
+      "endDateIso": "2026-12-31T00:00:00.000Z",
+      "volumeUsd": 76279,
+      "liquidityUsd": 56143
+    },
+    {
+      "marketId": "3145010",
+      "question": "Will Dune: Part Three win Best Picture at the 99th Academy Awards?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.095,
+      "favouritePrice": 0.905,
+      "endDateIso": "2027-03-14T23:59:00.000Z",
+      "volumeUsd": 75692,
+      "liquidityUsd": 55485
+    },
+    {
+      "marketId": "6322989",
+      "question": "Will the Fed decrease interest rates by 50+ bps after the March 2027 meeting?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.015,
+      "favouritePrice": 0.985,
+      "endDateIso": "2027-03-18T03:59:00.000Z",
+      "volumeUsd": 72539,
+      "liquidityUsd": 79546
+    },
+    {
+      "marketId": "5324614",
+      "question": "Friedrich Merz out as Chancellor of Germany before March 31, 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0655,
+      "favouritePrice": 0.9345,
+      "endDateIso": "2027-04-01T03:59:00.000Z",
+      "volumeUsd": 72343,
+      "liquidityUsd": 51157
+    },
+    {
+      "marketId": "7393476",
+      "question": "Iran full airspace closure by December 15, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.065,
+      "favouritePrice": 0.935,
+      "endDateIso": "2026-12-16T04:59:00.000Z",
+      "volumeUsd": 70263,
+      "liquidityUsd": 27911
+    },
+    {
+      "marketId": "5620493",
+      "question": "Will Donald Trump win the Nobel Peace Prize in 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.055,
+      "favouritePrice": 0.945,
+      "endDateIso": "2028-04-01T03:59:00.000Z",
+      "volumeUsd": 69122,
+      "liquidityUsd": 156692
+    },
+    {
+      "marketId": "4867871",
+      "question": "Will the next US-Iran senior diplomatic meeting take place in Qatar by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.061,
+      "favouritePrice": 0.939,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 67866,
+      "liquidityUsd": 51340
+    },
+    {
+      "marketId": "4798151",
+      "question": "Will Mark Carney be TIME Person of the Year 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.065,
+      "favouritePrice": 0.935,
+      "endDateIso": "2026-12-31T00:00:00.000Z",
+      "volumeUsd": 66320,
+      "liquidityUsd": 35428
+    },
+    {
+      "marketId": "3145012",
+      "question": "Will Digger win Best Picture at the 99th Academy Awards?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0155,
+      "favouritePrice": 0.9845,
+      "endDateIso": "2027-03-14T23:59:00.000Z",
+      "volumeUsd": 65663,
+      "liquidityUsd": 37411
+    },
+    {
+      "marketId": "2757909",
+      "question": "Will Jovo Bakić be the next Prime Minister of Serbia?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0155,
+      "favouritePrice": 0.9845,
+      "endDateIso": "2028-07-01T03:59:00.000Z",
+      "volumeUsd": 63184,
+      "liquidityUsd": 15630
+    },
+    {
+      "marketId": "7485810",
+      "question": "Israel x Iran ceasefire continues through December 11?",
+      "underdogSide": "No",
+      "underdogPrice": 0.085,
+      "favouritePrice": 0.915,
+      "endDateIso": "2026-12-12T04:59:00.000Z",
+      "volumeUsd": 62046,
+      "liquidityUsd": 28018
+    },
+    {
+      "marketId": "2373388",
+      "question": "U.S. agrees to give Ukraine security guarantee by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.039,
+      "favouritePrice": 0.961,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 61975,
+      "liquidityUsd": 52812
+    },
+    {
+      "marketId": "6264970",
+      "question": "Rockstar releases PC version of GTA VI by December 31, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0295,
+      "favouritePrice": 0.9705,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 61689,
+      "liquidityUsd": 17958
+    },
+    {
+      "marketId": "7350110",
+      "question": "Will the price of Bitcoin be above $62,000 on December 2?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0395,
+      "favouritePrice": 0.9605,
+      "endDateIso": "2026-12-02T17:00:00.000Z",
+      "volumeUsd": 60714,
+      "liquidityUsd": 63727
+    },
+    {
+      "marketId": "7029324",
+      "question": "Strait of Hormuz traffic returns to normal by January 31, 2027?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.04,
+      "favouritePrice": 0.96,
+      "endDateIso": "2027-02-01T04:59:00.000Z",
+      "volumeUsd": 59069,
+      "liquidityUsd": 82544
+    },
+    {
+      "marketId": "7483136",
+      "question": "Will TIME’s 2026 Person of the Year fall under Trump / Republicans?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.065,
+      "favouritePrice": 0.935,
+      "endDateIso": "2027-02-01T04:59:00.000Z",
+      "volumeUsd": 58815,
+      "liquidityUsd": 66208
+    },
+    {
+      "marketId": "3344920",
+      "question": "Will The Legend of Zelda: Ocarina of Time win Game of the Year at the 2026 Game Awards?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0215,
+      "favouritePrice": 0.9785,
+      "endDateIso": "2026-12-10T23:59:00.000Z",
+      "volumeUsd": 58587,
+      "liquidityUsd": 116190
+    },
+    {
+      "marketId": "3358976",
+      "question": "Will Nvidia’s market capitalization be between $4.50T and $5.00T at the end of 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0625,
+      "favouritePrice": 0.9375,
+      "endDateIso": "2026-12-31T23:59:00.000Z",
+      "volumeUsd": 58260,
+      "liquidityUsd": 20917
+    },
+    {
+      "marketId": "7301923",
+      "question": "Will Elon Musk post 280-299 tweets from November 27 to December 4, 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0135,
+      "favouritePrice": 0.9865,
+      "endDateIso": "2026-12-04T17:00:00.000Z",
+      "volumeUsd": 57741,
+      "liquidityUsd": 26121
+    },
+    {
+      "marketId": "7372246",
+      "question": "Will the price of Bitcoin be above $54,000 on December 3?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0105,
+      "favouritePrice": 0.9895,
+      "endDateIso": "2026-12-03T17:00:00.000Z",
+      "volumeUsd": 56898,
+      "liquidityUsd": 51253
+    },
+    {
+      "marketId": "4713375",
+      "question": "Bank of Japan increases interest rates by 25 bps after the December 2026 meeting?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0355,
+      "favouritePrice": 0.9645,
+      "endDateIso": "2026-12-18T00:00:00.000Z",
+      "volumeUsd": 56538,
+      "liquidityUsd": 12058
+    },
+    {
+      "marketId": "2363838",
+      "question": "Will Marco Rubio be TIME Person of the Year 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.029,
+      "favouritePrice": 0.971,
+      "endDateIso": "2026-12-31T00:00:00.000Z",
+      "volumeUsd": 55013,
+      "liquidityUsd": 52943
+    },
+    {
+      "marketId": "3358977",
+      "question": "Will Nvidia’s market capitalization be between $5.00T and $5.50T at the end of 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0215,
+      "favouritePrice": 0.9785,
+      "endDateIso": "2026-12-31T23:59:00.000Z",
+      "volumeUsd": 52094,
+      "liquidityUsd": 20017
+    },
+    {
+      "marketId": "7372249",
+      "question": "Will the price of Bitcoin be above $56,000 on December 3?",
+      "underdogSide": "No",
+      "underdogPrice": 0.0315,
+      "favouritePrice": 0.9685,
+      "endDateIso": "2026-12-03T17:00:00.000Z",
+      "volumeUsd": 50895,
+      "liquidityUsd": 56421
+    },
+    {
+      "marketId": "7404200",
+      "question": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0525,
+      "favouritePrice": 0.9475,
+      "endDateIso": "2028-01-01T04:59:00.000Z",
+      "volumeUsd": 50616,
+      "liquidityUsd": 99833
+    },
+    {
+      "marketId": "4418552",
+      "question": "AI lab announces Hodge Conjecture solution in 2026?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.055,
+      "favouritePrice": 0.945,
+      "endDateIso": "2027-01-01T04:59:00.000Z",
+      "volumeUsd": 50467,
+      "liquidityUsd": 26476
+    }
+  ],
+  "prevFileSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+}
