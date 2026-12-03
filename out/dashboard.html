@@ -52,15 +52,15 @@
     <h1>预测市场极限价格校准记录</h1>
     <div class="sub">Extreme-price calibration record · Polymarket · 结果出来之前先记录，事后对账</div>
   </div>
-  <div><span class="badge ok">CHAIN PASS · 1 records</span></div>
+  <div><span class="badge ok">CHAIN PASS · 3 records</span></div>
 </header>
 
 <div class="kpis">
-  <div class="kpi"><div class="k">已记录合约 / recorded</div><div class="v">285</div><div class="n">窗口 2026-12-02 → 2026-12-02</div></div>
-  <div class="kpi"><div class="k">已结算 / settled</div><div class="v">0</div><div class="n">待结算 285</div></div>
-  <div class="kpi"><div class="k">长尾均价 / mean price</div><div class="v">—</div><div class="n">记录时的弱侧报价</div></div>
-  <div class="kpi"><div class="k">长尾实际胜率 / realised</div><div class="v">—</div><div class="n">等待首批结算</div></div>
-  <div class="kpi"><div class="k">校准差 / calibration gap</div><div class="v ">—</div><div class="n">实际胜率 − 隐含概率</div></div>
+  <div class="kpi"><div class="k">已记录合约 / recorded</div><div class="v">421</div><div class="n">窗口 2026-12-02 → 2026-12-03</div></div>
+  <div class="kpi"><div class="k">已结算 / settled</div><div class="v">3</div><div class="n">待结算 418</div></div>
+  <div class="kpi"><div class="k">长尾均价 / mean price</div><div class="v">3.8c</div><div class="n">记录时的弱侧报价</div></div>
+  <div class="kpi"><div class="k">长尾实际胜率 / realised</div><div class="v">0.0%</div><div class="n">n = 3</div></div>
+  <div class="kpi"><div class="k">校准差 / calibration gap</div><div class="v neg">−3.8<small>pp</small></div><div class="n">实际胜率 − 隐含概率</div></div>
 </div>
 
 <h2>按价位分档 <span>Calibration by price bucket · 同一批结算合约的两侧</span></h2>
@@ -71,31 +71,31 @@
   </tr></thead>
   <tbody><tr>
       <td class="num strong">1–2c</td>
-      <td class="num">94</td>
-      <td class="num">0</td>
-      <td class="num">—</td>
-      <td class="num">—</td>
-      <td class="num ">—</td>
-      <td class="num ">—</td>
-      <td class="num ">—</td>
+      <td class="num">131</td>
+      <td class="num">1</td>
+      <td class="num">1.0c</td>
+      <td class="num">0.0%</td>
+      <td class="num neg">−1.0pp</td>
+      <td class="num neg">−$1.00</td>
+      <td class="num pos">+$0.01</td>
     </tr><tr>
       <td class="num strong">2–5c</td>
-      <td class="num">102</td>
-      <td class="num">0</td>
-      <td class="num">—</td>
-      <td class="num">—</td>
-      <td class="num ">—</td>
-      <td class="num ">—</td>
-      <td class="num ">—</td>
+      <td class="num">161</td>
+      <td class="num">1</td>
+      <td class="num">4.0c</td>
+      <td class="num">0.0%</td>
+      <td class="num neg">−4.0pp</td>
+      <td class="num neg">−$1.00</td>
+      <td class="num pos">+$0.04</td>
     </tr><tr>
       <td class="num strong">5–10c</td>
-      <td class="num">89</td>
-      <td class="num">0</td>
-      <td class="num">—</td>
-      <td class="num">—</td>
-      <td class="num ">—</td>
-      <td class="num ">—</td>
-      <td class="num ">—</td>
+      <td class="num">129</td>
+      <td class="num">1</td>
+      <td class="num">6.5c</td>
+      <td class="num">0.0%</td>
+      <td class="num neg">−6.5pp</td>
+      <td class="num neg">−$1.00</td>
+      <td class="num pos">+$0.07</td>
     </tr></tbody>
 </table>
 <div class="note">
@@ -105,15 +105,37 @@
 </div>
 
 <h2>校准曲线 <span>Implied vs realised, per bucket</span></h2>
-<div class="panel"><div style="padding:40px 8px;text-align:center;color:#5b6673;font-size:13.5px;line-height:1.9">
-         曲线要等第一批合约出结果才有意义 —— 目前 285 个合约已入库、0 个已结算。<br>
-         <span class="muted">The curve needs resolved contracts. 285 recorded, 0 settled so far.</span>
-       </div></div>
+<div class="panel"><svg viewBox="0 0 1060 216" width="100%" style="max-width:1060px;display:block"><line x1="74.0" y1="24" x2="74.0" y2="182" stroke="#e8ecf2" stroke-width="1"/><text x="74.0" y="200" text-anchor="middle" font-size="10.5" fill="#96a0ad" font-family="Consolas,monospace">0%</text><line x1="218.8" y1="24" x2="218.8" y2="182" stroke="#e8ecf2" stroke-width="1"/><text x="218.8" y="200" text-anchor="middle" font-size="10.5" fill="#96a0ad" font-family="Consolas,monospace">5%</text><line x1="363.6" y1="24" x2="363.6" y2="182" stroke="#e8ecf2" stroke-width="1"/><text x="363.6" y="200" text-anchor="middle" font-size="10.5" fill="#96a0ad" font-family="Consolas,monospace">10%</text><line x1="508.4" y1="24" x2="508.4" y2="182" stroke="#e8ecf2" stroke-width="1"/><text x="508.4" y="200" text-anchor="middle" font-size="10.5" fill="#96a0ad" font-family="Consolas,monospace">15%</text><line x1="653.2" y1="24" x2="653.2" y2="182" stroke="#e8ecf2" stroke-width="1"/><text x="653.2" y="200" text-anchor="middle" font-size="10.5" fill="#96a0ad" font-family="Consolas,monospace">20%</text><line x1="798.0" y1="24" x2="798.0" y2="182" stroke="#e8ecf2" stroke-width="1"/><text x="798.0" y="200" text-anchor="middle" font-size="10.5" fill="#96a0ad" font-family="Consolas,monospace">25%</text><text x="62" y="47" text-anchor="end" font-size="12.5" font-weight="700" fill="#12161c" font-family="Consolas,monospace">1–2c</text><rect x="74" y="32" width="29.0" height="9" fill="#c3cfe2" rx="2"/><rect x="74" y="45" width="1.5" height="9" fill="#1b4dd6" rx="2"/><text x="814" y="48" font-size="11.5" fill="#3a4552" font-family="Consolas,monospace">隐含 1.0%  实际 0.0%  n=1<tspan fill="#c0392b" font-weight="700"> · −1.0pp</tspan></text><text x="62" y="95" text-anchor="end" font-size="12.5" font-weight="700" fill="#12161c" font-family="Consolas,monospace">2–5c</text><rect x="74" y="80" width="114.4" height="9" fill="#c3cfe2" rx="2"/><rect x="74" y="93" width="1.5" height="9" fill="#1b4dd6" rx="2"/><text x="814" y="96" font-size="11.5" fill="#3a4552" font-family="Consolas,monospace">隐含 4.0%  实际 0.0%  n=1<tspan fill="#c0392b" font-weight="700"> · −4.0pp</tspan></text><text x="62" y="143" text-anchor="end" font-size="12.5" font-weight="700" fill="#12161c" font-family="Consolas,monospace">5–10c</text><rect x="74" y="128" width="188.2" height="9" fill="#c3cfe2" rx="2"/><rect x="74" y="141" width="1.5" height="9" fill="#1b4dd6" rx="2"/><text x="814" y="144" font-size="11.5" fill="#3a4552" font-family="Consolas,monospace">隐含 6.5%  实际 0.0%  n=1<tspan fill="#c0392b" font-weight="700"> · −6.5pp</tspan></text><g font-family="'Microsoft YaHei',sans-serif" font-size="11" fill="#5b6673">
+    <rect x="74" y="4" width="10" height="8" fill="#c3cfe2" rx="2"/><text x="89" y="12">市场隐含概率 implied</text>
+    <rect x="222" y="4" width="10" height="8" fill="#1b4dd6" rx="2"/><text x="237" y="12">实际胜率 realised</text>
+    <text x="342" y="12" fill="#96a0ad">pp = 百分点 · ▶ 表示超出坐标上限</text>
+  </g></svg></div>
 
 <h2>最近结算 <span>Latest resolved contracts</span></h2>
 <table>
   <thead><tr><th>合约 / market</th><th class="num">弱侧</th><th class="num">记录价</th><th class="num">结果</th><th class="num">每$1</th><th>判定</th></tr></thead>
-  <tbody><tr><td colspan="6" class="empty">尚无已结算合约 —— 采集从今天开始，合约到期并结算后此处会自动填充。<br><span class="muted">No settled contracts yet. The record starts today; this table fills as markets resolve.</span></td></tr></tbody>
+  <tbody><tr>
+        <td class="q">Will the price of Bitcoin be above $62,000 on December 2?</td>
+        <td class="num">Yes</td>
+        <td class="num strong">4.0c</td>
+        <td class="num">No</td>
+        <td class="num neg">−$1.00</td>
+        <td><span class="tag lose">长尾落败 LONG LOST</span></td>
+      </tr><tr>
+        <td class="q">Will the price of Bitcoin be above $58,000 on December 2?</td>
+        <td class="num">No</td>
+        <td class="num strong">6.5c</td>
+        <td class="num">Yes</td>
+        <td class="num neg">−$1.00</td>
+        <td><span class="tag lose">长尾落败 LONG LOST</span></td>
+      </tr><tr>
+        <td class="q">Will the price of Bitcoin be above $56,000 on December 2?</td>
+        <td class="num">No</td>
+        <td class="num strong">1.0c</td>
+        <td class="num">Yes</td>
+        <td class="num neg">−$1.00</td>
+        <td><span class="tag lose">长尾落败 LONG LOST</span></td>
+      </tr></tbody>
 </table>
 
 <h2>采集状态 <span>Collection status</span></h2>
@@ -121,18 +143,24 @@
   <table>
     <thead><tr><th>日期 / date</th><th class="num">合约数</th><th class="num">最便宜弱侧</th><th class="num">最快到期</th><th>链上哈希</th></tr></thead>
     <tbody><tr>
+        <td class="strong">2026-12-03</td>
+        <td class="num">313</td>
+        <td class="num">1.0c</td>
+        <td class="num">2026-12-03</td>
+        <td class="num muted">9f51ad529f6f63f2…</td>
+      </tr><tr>
         <td class="strong">2026-12-02</td>
         <td class="num">285</td>
         <td class="num">1.0c</td>
         <td class="num">2026-12-02</td>
-        <td class="num muted">5764f8ade0b34683…</td>
+        <td class="num muted">—</td>
       </tr></tbody>
   </table>
-  <div class="note">最近一次采集：2026-12-02T07:21:34.649Z · 链头：<code>5764f8ade0b34683123dff96…</code> · 复算：<code>node verify-ledger.mjs</code></div>
+  <div class="note">最近一次采集：2026-12-03T14:00:01.414Z · 链头：<code>9f51ad529f6f63f2e1963ec2…</code> · 复算：<code>node verify-ledger.mjs</code></div>
 </div>
 
 <footer>
-  <div>generated 2026-12-02 22:00 UTC+8 · source: gamma-api.polymarket.com</div>
-  <div>链头 5764f8ade0b34683123d… · 1 records</div>
+  <div>generated 2026-12-03 22:00 UTC+8 · source: gamma-api.polymarket.com</div>
+  <div>链头 9f51ad529f6f63f2e196… · 3 records</div>
 </footer>
 </div></body></html>

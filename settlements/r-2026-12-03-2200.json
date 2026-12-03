@@ -1,0 +1,54 @@
+{
+  "schema": "pm-calibration/settlement/v1",
+  "kind": "settlement",
+  "settledAtIso": "2026-12-03T14:00:13.785Z",
+  "settledDateUtc8": "2026-12-03",
+  "source": "https://gamma-api.polymarket.com/markets/{id}",
+  "rule": "winner = the outcome whose resolved price is exactly 1; underdogWon = winner equals the side recorded in the snapshot",
+  "resultCount": 3,
+  "results": [
+    {
+      "marketId": "7350099",
+      "question": "Will the price of Bitcoin be above $56,000 on December 2?",
+      "underdogSide": "No",
+      "underdogPrice": 0.01,
+      "favouritePrice": 0.99,
+      "winnerSide": "Yes",
+      "underdogWon": false,
+      "pnlPerDollar": -1,
+      "endDateIso": "2026-12-02T17:00:00.000Z",
+      "firstSeenSnapshot": "2026-12-02",
+      "resolutionStatus": "resolved",
+      "settledAtIso": "2026-12-03T14:00:13.785Z"
+    },
+    {
+      "marketId": "7350103",
+      "question": "Will the price of Bitcoin be above $58,000 on December 2?",
+      "underdogSide": "No",
+      "underdogPrice": 0.065,
+      "favouritePrice": 0.935,
+      "winnerSide": "Yes",
+      "underdogWon": false,
+      "pnlPerDollar": -1,
+      "endDateIso": "2026-12-02T17:00:00.000Z",
+      "firstSeenSnapshot": "2026-12-02",
+      "resolutionStatus": "resolved",
+      "settledAtIso": "2026-12-03T14:00:13.785Z"
+    },
+    {
+      "marketId": "7350110",
+      "question": "Will the price of Bitcoin be above $62,000 on December 2?",
+      "underdogSide": "Yes",
+      "underdogPrice": 0.0395,
+      "favouritePrice": 0.9605,
+      "winnerSide": "No",
+      "underdogWon": false,
+      "pnlPerDollar": -1,
+      "endDateIso": "2026-12-02T17:00:00.000Z",
+      "firstSeenSnapshot": "2026-12-02",
+      "resolutionStatus": "resolved",
+      "settledAtIso": "2026-12-03T14:00:13.785Z"
+    }
+  ],
+  "prevFileSha256": "37eff8cd30c73de91e05ed48530fb4b04a1fc6f41b6d3784dbe57920587062a1"
+}
